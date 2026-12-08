@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    padding: 30px 15px;
+    color: #333333;
+    line-height: 1.5;
+}
+
+/* Khung trang chính */
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e0e0e0;
+}
+
+/* Dải tiêu đề chính */
+.khung-km header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+
+.khung-km header h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    font-size: 18px;
+    letter-spacing: 0.5px;
+}
+
+/* Bố cục 2 cột với vạch phân cách dọc 1px ở giữa */
+.noi-dung {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    padding: 20px;
+    gap: 20px;
+}
+
+.vach-ngan {
+    background-color: #C8102E;
+    width: 1px;
+    height: 100%;
+}
+
+/* Ảnh sản phẩm nổi góc phải cột 1 */
+.anh-sp {
+    float: right;
+    width: 130px;
+    height: auto;
+    margin: 0 0 10px 12px;
+    border-radius: 4px;
+}
+
+/* Định dạng các mục nội dung */
+.muc {
+    margin-bottom: 16px;
+}
+
+.muc h2 {
+    color: #C8102E;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.muc ul,
+.muc ol {
+    padding-left: 20px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+.muc li {
+    margin-bottom: 6px;
+}
