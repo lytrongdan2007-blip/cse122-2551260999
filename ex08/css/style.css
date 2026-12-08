@@ -1,1 +1,146 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    color: #222222;
+    line-height: 1.5;
+    padding: 20px;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Tiêu đề trang */
+.banner {
+    background-color: #1668C1;
+    color: #ffffff;
+    padding: 16px 20px;
+    text-align: center;
+    border-bottom: 2px solid #0f4c8f;
+}
+
+.banner h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* Bố cục 2 vùng: Sidebar 210px + Nội dung chính 1fr */
+.layout {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    align-items: start;
+}
+
+/* Menu dọc bên trái */
+.sidebar {
+    background-color: #eaf2fb;
+    border-right: 1px solid #c5daf2;
+    padding: 15px 12px;
+    position: sticky;
+    top: 20px;
+}
+
+.sidebar ul {
+    list-style-type: square;
+    padding-left: 18px;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+    color: #1668C1;
+}
+
+.sidebar a {
+    color: #1668C1;
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.sidebar a:hover {
+    color: #0d3e75;
+}
+
+/* Vùng nội dung chính */
+.content {
+    padding: 15px 20px;
+}
+
+.category {
+    margin-bottom: 24px;
+    border: 1px solid #d9e4f0;
+}
+
+.category-title {
+    background-color: #1668C1;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 12px;
+}
+
+/* Lưới bài viết kèm ảnh thu nhỏ 140px bên phải */
+.post {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 15px;
+    padding: 12px;
+    border-bottom: 1px dashed #d0d7de;
+    align-items: start;
+}
+
+.post:last-of-type {
+    border-bottom: none;
+}
+
+.post-text h3 {
+    color: #1668C1;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+.post-text p {
+    font-size: 13.5px;
+    text-align: justify;
+    color: #333333;
+}
+
+.post img {
+    width: 140px;
+    height: auto;
+    border: 1px solid #cccccc;
+    padding: 2px;
+    background-color: #ffffff;
+}
+
+/* Liên kết Về đầu trang */
+.back-top {
+    background-color: #f4f7fa;
+    text-align: right;
+    padding: 6px 12px;
+    border-top: 1px solid #e1e8f0;
+}
+
+.back-top a {
+    font-size: 13px;
+    color: #1668C1;
+    text-decoration: underline;
+}
+
+.back-top a:hover {
+    color: #0d3e75;
+}
