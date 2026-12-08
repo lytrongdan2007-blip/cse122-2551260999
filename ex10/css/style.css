@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.5;
+    padding: 40px 15px;
+}
+
+/* Khung thẻ Form */
+.the-form {
+    width: 660px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Đầu thẻ Form */
+.the-form header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.the-form header p {
+    font-size: 14px;
+    opacity: 0.92;
+}
+
+/* Thân biểu mẫu */
+.noi-dung-form {
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Hàng 2 cột */
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.nhom-truong {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.nhom-truong label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.nhom-truong input,
+.nhom-truong select,
+.nhom-truong textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.nhom-truong input:focus,
+.nhom-truong select:focus,
+.nhom-truong textarea:focus {
+    border-color: #0f766e;
+}
+
+/* Hộp kiểm */
+.nhom-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #334155;
+}
+
+.nhom-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f766e;
+    cursor: pointer;
+}
+
+.nhom-checkbox label {
+    cursor: pointer;
+}
+
+/* Cặp nút bấm */
+.nhom-nut {
+    display: flex;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.nhom-nut button {
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.nhom-nut button:hover {
+    opacity: 0.9;
+}
+
+.btn-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.btn-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
