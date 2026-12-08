@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef2f7;
+    color: #333333;
+    line-height: 1.6;
+    padding: 40px 15px;
+}
+
+/* Khung thẻ CV 2 cột */
+.the-cv {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Cột thông tin trái */
+.cot-trai {
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    padding: 35px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Avatar chữ tròn */
+.avatar {
+    width: 110px;
+    height: 110px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.ho-ten {
+    font-size: 22px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 4px;
+}
+
+.chuc-danh {
+    font-size: 14px;
+    opacity: 0.9;
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.lien-he {
+    list-style: none;
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.25);
+    padding-top: 20px;
+}
+
+.lien-he li {
+    margin-bottom: 12px;
+    word-break: break-word;
+}
+
+/* Cột nội dung phải */
+.cot-phai {
+    padding: 35px 32px;
+    background-color: #FFFFFF;
+}
+
+.muc-cv {
+    margin-bottom: 26px;
+}
+
+.muc-cv:last-child {
+    margin-bottom: 0;
+}
+
+.cot-phai h3 {
+    color: #1565C0;
+    font-size: 18px;
+    font-weight: 700;
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #e3ebf5;
+}
+
+.cot-phai p {
+    font-size: 14.5px;
+    color: #333333;
+}
+
+/* Danh sách thẻ kỹ năng dạng viên thuốc (chip) */
+.ds-ky-nang {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.ds-ky-nang li {
+    background-color: #e8f1fc;
+    color: #1565C0;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 999px;
+}
+
+/* Liên kết mạng xã hội */
+.lien-ket a {
+    color: #1565C0;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.lien-ket a:hover {
+    text-decoration: underline;
+}
