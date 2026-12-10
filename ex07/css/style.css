@@ -91,3 +91,22 @@ body {
 .muc li {
     margin-bottom: 6px;
 }
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .noi-dung {
+        grid-template-columns: 1fr;
+    }
+
+    .vach-ngan {
+        height: 1px;
+        width: 100%;
+    }
+
+    .khung-km header h1 {
+        font-size: 22px;
+    }
+}

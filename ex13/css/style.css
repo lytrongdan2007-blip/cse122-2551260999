@@ -65,3 +65,18 @@ h1 {
         visibility: hidden;
     }
 }
+
+@media (max-width: 700px) {
+    body {
+        padding: 12px;
+    }
+
+    .dong-ho {
+        gap: 4px;
+    }
+
+    .chu-so,
+    .dau-hai-cham {
+        width: clamp(8px, 7vw, 38px);
+    }
+}

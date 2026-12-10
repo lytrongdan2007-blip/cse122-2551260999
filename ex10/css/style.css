@@ -137,3 +137,25 @@ body {
     background-color: #e2e8f0;
     color: #334155;
 }
+
+@media (max-width: 700px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .noi-dung-form {
+        padding: 20px 16px;
+    }
+
+    .nhom-nut {
+        flex-direction: column;
+    }
+
+    .nhom-nut button {
+        width: 100%;
+    }
+}

@@ -144,3 +144,32 @@ body {
 .back-top a:hover {
     color: #0d3e75;
 }
+
+@media (max-width: 760px) {
+    .container {
+        margin: 12px;
+        width: auto;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        position: static;
+    }
+
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .post {
+        grid-template-columns: 1fr;
+    }
+
+    .post img {
+        width: 100%;
+    }
+}
