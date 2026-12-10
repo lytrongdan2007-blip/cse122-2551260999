@@ -20,4 +20,4 @@ Chưa đính kèm ảnh chụp.
 
 ## Thông tin sinh viên
 - Mã sinh viên: 2551260999
-- Họ và tên: chưa cung cấp
+- Họ và tên: Lý Trọng Đàn
