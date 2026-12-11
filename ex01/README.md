@@ -29,4 +29,4 @@ Mở `ex01/index.html` trên trình duyệt để xem giao diện và chụp ả
 ## Thông tin sinh viên
 
 - Mã sinh viên: `2551260999`.
-- Họ và tên: Lý Trọng Đàn.
+- Họ và tên: Lý Trọng Đàn

@@ -6,6 +6,7 @@ const anhChuSo = {
     giayChuc: document.getElementById("giay-chuc"),
     giayDonVi: document.getElementById("giay-don-vi")
 };
+const loiChao = document.getElementById("loi-chao");
 
 function capNhatChuSo(anh, so) {
     anh.src = `images/0${so}.gif`;
@@ -13,17 +14,17 @@ function capNhatChuSo(anh, so) {
 }
 
 function capNhatLoiChao(gio) {
-    let loiChao;
+    let loiChaoText;
 
     if (gio < 12) {
-        loiChao = "Chào buổi sáng!";
+        loiChaoText = "Chào buổi sáng!";
     } else if (gio < 18) {
-        loiChao = "Chào buổi chiều!";
+        loiChaoText = "Chào buổi chiều!";
     } else {
-        loiChao = "Chào buổi tối!";
+        loiChaoText = "Chào buổi tối!";
     }
 
-    document.getElementById("loi-chao").textContent = loiChao;
+    loiChao.textContent = loiChaoText;
 }
 
 function capNhat() {

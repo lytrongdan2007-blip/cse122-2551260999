@@ -1,3 +1,12 @@
+:root {
+    --background: #FAF3E0;
+    --primary: #E65100;
+    --table-even: #FDF8EF;
+    --table-border: #E0D6C2;
+    --surface: #FFFFFF;
+    --text: #222222;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -6,7 +15,7 @@ body {
     margin: 0;
     padding: 24px;
     min-height: 100vh;
-    background-color: #FAF3E0;
+    background-color: var(--background);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -19,7 +28,7 @@ body {
 }
 
 h1 {
-    color: #E65100;
+    color: var(--primary);
     font-size: 26px;
     text-align: center;
     margin: 0 0 24px 0;
@@ -40,33 +49,31 @@ h1 {
 
 table {
     width: 100%;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     border-collapse: collapse;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
 }
 
 thead th {
-    background-color: #E65100;
-    color: #FFFFFF;
+    background-color: var(--primary);
+    color: var(--surface);
     font-weight: bold;
     padding: 9px 12px;
-    border: 1px solid #E0D6C2;
+    border: 1px solid var(--table-border);
 }
 
 tbody td {
     padding: 9px 12px;
-    border-bottom: 1px solid #E0D6C2;
-    border-left: 1px solid #E0D6C2;
-    border-right: 1px solid #E0D6C2;
-    color: #222222;
+    border-bottom: 1px solid var(--table-border);
+    color: var(--text);
 }
 
 tbody tr:nth-child(odd) {
-    background-color: #FFFFFF;
+    background-color: var(--surface);
 }
 
 tbody tr:nth-child(even) {
-    background-color: #FDF8EF;
+    background-color: var(--table-even);
 }
 
 .cot-stt {

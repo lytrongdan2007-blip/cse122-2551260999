@@ -1,3 +1,12 @@
+:root {
+    --primary: #0f766e;
+    --text: #1e293b;
+    --label: #334155;
+    --surface: #FFFFFF;
+    --border: #cbd5e1;
+    --reset: #e2e8f0;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -13,36 +22,36 @@ body {
 }
 
 /* Khung thẻ Form */
-.the-form {
+.form-card {
     width: 660px;
     max-width: 100%;
     margin: 0 auto;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
 /* Đầu thẻ Form */
-.the-form header {
-    background-color: #0f766e;
-    color: #FFFFFF;
+.form-card header {
+    background-color: var(--primary);
+    color: var(--surface);
     padding: 20px 26px;
 }
 
-.the-form header h1 {
+.form-card header h1 {
     font-size: 22px;
     font-weight: 700;
     margin-bottom: 4px;
 }
 
-.the-form header p {
+.form-card header p {
     font-size: 14px;
     opacity: 0.92;
 }
 
 /* Thân biểu mẫu */
-.noi-dung-form {
+.form-content {
     padding: 24px 26px;
     display: flex;
     flex-direction: column;
@@ -50,71 +59,71 @@ body {
 }
 
 /* Hàng 2 cột */
-.dong-2-cot {
+.two-columns {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
 
-.nhom-truong {
+.field-group {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
-.nhom-truong label {
+.field-group label {
     font-size: 14px;
     font-weight: 600;
-    color: #334155;
+    color: var(--label);
 }
 
-.nhom-truong input,
-.nhom-truong select,
-.nhom-truong textarea {
+.field-group input,
+.field-group select,
+.field-group textarea {
     width: 100%;
     padding: 10px 12px;
     font-size: 14px;
     font-family: inherit;
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--border);
     border-radius: 6px;
     outline: none;
     transition: border-color 0.2s;
 }
 
-.nhom-truong input:focus,
-.nhom-truong select:focus,
-.nhom-truong textarea:focus {
-    border-color: #0f766e;
+.field-group input:focus,
+.field-group select:focus,
+.field-group textarea:focus {
+    border-color: var(--primary);
 }
 
 /* Hộp kiểm */
-.nhom-checkbox {
+.checkbox-group {
     display: flex;
     align-items: center;
     gap: 8px;
     font-size: 14px;
-    color: #334155;
+    color: var(--label);
 }
 
-.nhom-checkbox input[type="checkbox"] {
+.checkbox-group input[type="checkbox"] {
     width: 16px;
     height: 16px;
-    accent-color: #0f766e;
+    accent-color: var(--primary);
     cursor: pointer;
 }
 
-.nhom-checkbox label {
+.checkbox-group label {
     cursor: pointer;
 }
 
 /* Cặp nút bấm */
-.nhom-nut {
+.button-group {
     display: flex;
     gap: 12px;
     margin-top: 4px;
 }
 
-.nhom-nut button {
+.button-group button {
     padding: 10px 20px;
     font-size: 14px;
     font-weight: 600;
@@ -124,38 +133,38 @@ body {
     transition: opacity 0.2s;
 }
 
-.nhom-nut button:hover {
+.button-group button:hover {
     opacity: 0.9;
 }
 
-.btn-gui {
-    background-color: #0f766e;
-    color: #FFFFFF;
+.submit-button {
+    background-color: var(--primary);
+    color: var(--surface);
 }
 
-.btn-nhap-lai {
-    background-color: #e2e8f0;
-    color: #334155;
+.reset-button {
+    background-color: var(--reset);
+    color: var(--label);
 }
 
-@media (max-width: 700px) {
+@media (max-width: 600px) {
     body {
         padding: 16px 10px;
     }
 
-    .dong-2-cot {
+    .two-columns {
         grid-template-columns: 1fr;
     }
 
-    .noi-dung-form {
+    .form-content {
         padding: 20px 16px;
     }
 
-    .nhom-nut {
+    .button-group {
         flex-direction: column;
     }
 
-    .nhom-nut button {
+    .button-group button {
         width: 100%;
     }
 }

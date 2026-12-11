@@ -31,27 +31,34 @@ const kyQuan = [
     }
 ];
 
-const luoiKyQuan = document.getElementById("luoi-ky-quan");
+const wonderGrid = document.getElementById("wonder-grid");
 
-kyQuan.forEach(function (kyQuanItem, index) {
-    const the = document.createElement("article");
-    the.className = "the";
+function renderWonders() {
+    kyQuan.forEach(function (wonder, index) {
+        const card = document.createElement("article");
+        card.className = "wonder-card";
+        card.tabIndex = 0;
 
-    const anh = document.createElement("img");
-    anh.src = kyQuanItem.anh;
-    anh.alt = kyQuanItem.ten;
-    anh.loading = "lazy";
+        const image = document.createElement("img");
+        image.src = wonder.anh;
+        image.alt = wonder.ten;
+        image.loading = "lazy";
+        image.width = 2688;
+        image.height = 1512;
 
-    const noiDung = document.createElement("div");
-    noiDung.className = "the-noi-dung";
+        const content = document.createElement("div");
+        content.className = "card-content";
 
-    const tieuDe = document.createElement("h2");
-    tieuDe.textContent = `${index + 1}. ${kyQuanItem.ten}`;
+        const title = document.createElement("h2");
+        title.textContent = `${index + 1}. ${wonder.ten}`;
 
-    const moTa = document.createElement("p");
-    moTa.textContent = kyQuanItem.moTa;
+        const description = document.createElement("p");
+        description.textContent = wonder.moTa;
 
-    noiDung.append(tieuDe, moTa);
-    the.append(anh, noiDung);
-    luoiKyQuan.append(the);
-});
+        content.append(title, description);
+        card.append(image, content);
+        wonderGrid.append(card);
+    });
+}
+
+document.addEventListener("DOMContentLoaded", renderWonders);

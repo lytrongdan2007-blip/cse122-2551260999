@@ -1,3 +1,10 @@
+:root {
+    --brand: #C8102E;
+    --brand-light: #FBE3E8;
+    --surface: #FFFFFF;
+    --text: #333333;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -13,32 +20,32 @@ body {
 }
 
 /* Khung trang chính */
-.khung-km {
+.promo-frame {
     width: 860px;
     max-width: 100%;
     margin: 0 auto;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
     border: 1px solid #e0e0e0;
 }
 
 /* Dải tiêu đề chính */
-.khung-km header {
-    background-color: #C8102E;
-    color: #FFFFFF;
+.promo-frame header {
+    background-color: var(--brand);
+    color: var(--surface);
     padding: 14px;
     text-align: center;
 }
 
-.khung-km header h1 {
+.promo-frame header h1 {
     font-size: 22px;
     font-weight: 700;
 }
 
 /* Dải tiêu đề phụ */
-.dai-phu {
-    background-color: #FBE3E8;
-    color: #C8102E;
+.sub-banner {
+    background-color: var(--brand-light);
+    color: var(--brand);
     font-weight: 700;
     padding: 7px;
     text-align: center;
@@ -47,21 +54,21 @@ body {
 }
 
 /* Bố cục 2 cột với vạch phân cách dọc 1px ở giữa */
-.noi-dung {
+.content {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
     padding: 20px;
     gap: 20px;
 }
 
-.vach-ngan {
-    background-color: #C8102E;
+.divider {
+    background-color: var(--brand);
     width: 1px;
     height: 100%;
 }
 
 /* Ảnh sản phẩm nổi góc phải cột 1 */
-.anh-sp {
+.product-img {
     float: right;
     width: 130px;
     height: auto;
@@ -70,25 +77,29 @@ body {
 }
 
 /* Định dạng các mục nội dung */
-.muc {
+.section {
     margin-bottom: 16px;
 }
 
-.muc h2 {
-    color: #C8102E;
+.section h2 {
+    color: var(--brand);
     font-size: 16px;
     font-weight: 700;
     margin-bottom: 8px;
 }
 
-.muc ul,
-.muc ol {
+.section h2::before {
+    content: "□ ";
+}
+
+.section ul,
+.section ol {
     padding-left: 20px;
     font-size: 14px;
     text-align: justify;
 }
 
-.muc li {
+.section li {
     margin-bottom: 6px;
 }
 
@@ -97,16 +108,22 @@ body {
         padding: 12px;
     }
 
-    .noi-dung {
+    .content {
         grid-template-columns: 1fr;
     }
 
-    .vach-ngan {
+    .divider {
         height: 1px;
         width: 100%;
     }
 
-    .khung-km header h1 {
+    .product-img {
+        float: none;
+        display: block;
+        margin: 0 auto 12px;
+    }
+
+    .promo-frame header h1 {
         font-size: 22px;
     }
 }

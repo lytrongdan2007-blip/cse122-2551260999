@@ -1,3 +1,10 @@
+:root {
+    --primary: #C2185B;
+    --pink: #FFC0CB;
+    --link: #0000EE;
+    --surface: #FFFFFF;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -16,7 +23,7 @@ body {
 .khung-trang {
     width: 780px;
     max-width: 100%;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
     padding: 28px 32px;
     border: 1px solid #f48fb1;
     border-radius: 8px;
@@ -24,7 +31,7 @@ body {
 }
 
 h1 {
-    color: #C2185B;
+    color: var(--primary);
     font-size: 26px;
     text-align: center;
     margin: 0 0 22px 0;
@@ -43,9 +50,19 @@ h1 {
     border-radius: 6px;
 }
 
+.muc {
+    background-color: var(--pink);
+    padding: 10px 12px;
+    margin-bottom: 14px;
+}
+
+.muc ul {
+    margin-bottom: 0;
+}
+
 .nhan-muc {
-    display: inline-block;
-    background-color: #FFC0CB;
+    display: block;
+    background-color: var(--pink);
     color: #000000;
     font-weight: bold;
     padding: 4px 10px;
@@ -67,15 +84,8 @@ ul {
     list-style-type: circle;
 }
 
-hr {
-    border: none;
-    height: 1px;
-    background-color: #cccccc;
-    margin: 14px 0;
-}
-
 .ban-quyen {
-    color: #0000EE;
+    color: var(--link);
     text-decoration: underline;
     text-align: center;
     margin: 18px 0 0 0;

@@ -2,6 +2,7 @@ const formLich = document.getElementById("form-lich");
 const ngayNhap = document.getElementById("ngay-nhap");
 const thangNhap = document.getElementById("thang-nhap");
 const namNhap = document.getElementById("nam-nhap");
+const formError = document.getElementById("form-error");
 
 const dinhDangThu = new Intl.DateTimeFormat("vi-VN", {
     weekday: "long"
@@ -67,12 +68,22 @@ capNhatLich(homNay.getDate(), homNay.getMonth() + 1, homNay.getFullYear());
 
 formLich.addEventListener("submit", function (event) {
     event.preventDefault();
+    formError.textContent = "";
 
     const ngay = Number(ngayNhap.value);
     const thang = Number(thangNhap.value);
     const nam = Number(namNhap.value);
 
     if (!capNhatLich(ngay, thang, nam)) {
-        alert("Ngày, tháng hoặc năm không hợp lệ.");
+        if (!Number.isInteger(thang) || thang < 1 || thang > 12) {
+            formError.textContent = "Tháng phải nằm trong khoảng từ 1 đến 12.";
+            thangNhap.focus();
+        } else if (!Number.isInteger(nam) || nam < 1 || nam > 9999) {
+            formError.textContent = "Năm phải nằm trong khoảng từ 1 đến 9999.";
+            namNhap.focus();
+        } else {
+            formError.textContent = "Ngày không hợp lệ trong tháng đã chọn.";
+            ngayNhap.focus();
+        }
     }
 });

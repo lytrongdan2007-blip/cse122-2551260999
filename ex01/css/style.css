@@ -21,9 +21,9 @@ body {
     font-family: "Times New Roman", Times, serif;
 }
 
-.khung {
-    width: 100%;
-    max-width: 640px;
+.khung,
+.khung-tho {
+    width: min(640px, calc(100% - 32px));
     padding: 24px;
     background-color: var(--nen);
     border: 1px solid var(--vien);
@@ -53,7 +53,15 @@ h1 {
     color: var(--xanh);
 }
 
+.xanh {
+    color: var(--xanh);
+}
+
 .kho-2 {
+    color: var(--do);
+}
+
+.do {
     color: var(--do);
 }
 
