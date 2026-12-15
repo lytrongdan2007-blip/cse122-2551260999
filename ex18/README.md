@@ -1,0 +1,40 @@
+# Bài tập 18
+
+## Giới thiệu
+
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
+
+## Cấu trúc thư mục
+
+```text
+ex18/
+├── index.html
+├── README.md
+├── css/
+│   └── style.css
+└── images/
+    ├── diendien.jpg
+    └── screenshot.png
+```
+
+## Cách chạy
+
+Mở trực tiếp tệp `ex18/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
+
+## Công nghệ sử dụng
+
+- HTML5
+- CSS3
+
+## Các hiệu ứng giao diện
+
+- Bố cục Grid
+- Thiết kế Responsive
+
+## Ảnh mô tả bài 18
+![Ảnh mô tả bài 18](images/screenshot.png)
+## Tác giả
+
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

@@ -1,0 +1,172 @@
+:root {
+    --nen: #fffaf0;
+    --trang: #ffffff;
+    --vang: #facc15;
+    --vang-dam: #ca8a04;
+    --vang-nhat: #fff7cc;
+    --vien: #fde68a;
+    --chu: #292524;
+    --chu-nhat: #78716c;
+    --xanh-la: #3f6212;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #ffffff;
+    color: var(--chu);
+    font-family: "Times New Roman", Times, Georgia, serif;
+    text-rendering: optimizeLegibility;
+}
+
+.trang-bai-viet {
+    width: 100%;
+    min-height: 100vh;
+    padding: 28px 10px 32px;
+}
+
+.noi-dung-bai-viet {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    background: var(--trang);
+}
+
+.tieu-de-bai-viet {
+    margin-bottom: 14px;
+}
+
+.tieu-de-bai-viet h1 {
+    margin: 0;
+    color: #e64926;
+    font-size: 36px;
+    line-height: 1.15;
+}
+
+.tieu-de-bai-viet p {
+    margin: 2px 0 0;
+    color: #df3f1f;
+    font-size: 18px;
+    line-height: 1.2;
+}
+
+.noi-dung {
+    display: grid;
+    grid-template-columns: 65% 35%;
+    column-gap: 0;
+    align-items: start;
+}
+
+.phan-mo-dau {
+    min-width: 0;
+}
+
+.phan-mo-dau p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.45;
+}
+
+.phan-mo-dau p::first-letter {
+    float: left;
+    margin: 2px 7px 0 0;
+    color: #ef5a20;
+    font-size: 58px;
+    line-height: 0.85;
+}
+
+.hinh-dien-dien {
+    display: block;
+    width: 100%;
+    height: 152px;
+    border: 1px solid #ececec;
+    object-fit: cover;
+}
+
+.bai-viet-cuoi {
+    grid-column: 1;
+}
+
+.bai-viet-cuoi p {
+    margin: 72px 0 0;
+    font-size: 18px;
+    line-height: 1.45;
+}
+
+.hop-danh-sach {
+    grid-column: 1 / -1;
+    margin-top: 48px;
+    padding: 14px 20px 16px;
+    border: 2px solid #32a852;
+    border-radius: 6px;
+    background: #fbfff9;
+}
+
+.hop-danh-sach h2 {
+    margin: 0 0 8px;
+    color: #b45309;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.hop-danh-sach ul {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 34px;
+    row-gap: 1px;
+    list-style: none;
+}
+
+.hop-danh-sach li {
+    position: relative;
+    padding: 5px 4px 5px 18px;
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.hop-danh-sach li::before {
+    content: "";
+    position: absolute;
+    top: 9px;
+    left: 5px;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #1f2937;
+}
+
+@media (max-width: 760px) {
+    .trang-bai-viet {
+        padding: 16px 12px 24px;
+    }
+
+    .noi-dung {
+        grid-template-columns: 1fr;
+    }
+
+    .hinh-dien-dien,
+    .bai-viet-cuoi,
+    .hop-danh-sach {
+        grid-column: 1;
+    }
+
+    .hinh-dien-dien {
+        width: min(220px, 100%);
+        margin-top: 12px;
+    }
+
+    .hop-danh-sach {
+        margin-top: 24px;
+    }
+
+    .hop-danh-sach ul {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,176 @@
+:root {
+    --do-banner: #c62828;
+    --do-dam: #8e0000;
+    --trang: #ffffff;
+    --chu: #263238;
+    --vien: #e0e0e0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f4f6f8;
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cong-thong-tin {
+    width: 100%;
+    max-width: 1280px;
+    min-height: 100vh;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr) 220px;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    background: var(--trang);
+}
+
+.banner {
+    grid-area: banner;
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 28px;
+    background:
+        linear-gradient(rgba(198, 40, 40, 0.88), rgba(198, 40, 40, 0.88)),
+        url("../images/nen-banner.jpg") center / cover no-repeat;
+    color: var(--trang);
+}
+
+.banner .logo {
+    width: 125px;
+    height: 125px;
+    border: 4px solid #ffffff;
+    border-radius: 50%;
+    background: #ffffff;
+    object-fit: contain;
+}
+
+.banner h1 {
+    margin: 0;
+    font-size: clamp(32px, 4vw, 46px);
+    line-height: 1.15;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.menu {
+    grid-area: menu;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(180deg, var(--do-banner), var(--do-dam));
+}
+
+.menu a {
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    padding: 14px 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    font-weight: 700;
+    line-height: 1.35;
+    text-decoration: none;
+}
+
+.menu a:hover,
+.menu a:focus-visible {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.noi-dung {
+    grid-area: main;
+    min-height: 500px;
+    padding: 32px;
+    background: #ffffff;
+}
+
+.noi-dung h2 {
+    margin: 0 0 20px;
+    color: var(--do-banner);
+    font-size: 28px;
+}
+
+.noi-dung p {
+    font-size: 17px;
+    line-height: 1.75;
+}
+
+.quang-cao {
+    grid-area: qc;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px 18px;
+    border-left: 1px solid var(--vien);
+    background: #fafafa;
+}
+
+.quang-cao img {
+    display: block;
+    width: 100%;
+    height: 155px;
+    border: 1px solid var(--vien);
+    border-radius: 6px;
+    background: #ffffff;
+    object-fit: contain;
+}
+
+@media (max-width: 760px) {
+    .cong-thong-tin {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner {
+        min-height: 120px;
+        padding: 16px;
+    }
+
+    .banner .logo {
+        width: 78px;
+        height: 78px;
+    }
+
+    .menu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .noi-dung {
+        min-height: auto;
+        padding: 22px 16px;
+    }
+
+    .quang-cao {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        border-top: 1px solid var(--vien);
+        border-left: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner {
+        align-items: center;
+    }
+
+    .banner h1 {
+        font-size: 21px;
+    }
+
+    .menu,
+    .quang-cao {
+        grid-template-columns: 1fr;
+    }
+}

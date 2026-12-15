@@ -1,0 +1,179 @@
+:root {
+    --nen: #f8fafc;
+    --hong: #ef1f3a;
+    --xanh-nhat: #eff6ff;
+    --vien-xanh: #b8d9ff;
+    --chu: #1f2937;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--nen);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    max-width: 1280px;
+}
+
+.tieu-de-trang {
+    color: var(--hong);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.card {
+    overflow: hidden;
+    border: 0;
+    border-radius: 7px;
+}
+
+.card-img-top {
+    height: 112px;
+    border-radius: 7px 7px 0 0;
+    object-fit: cover;
+}
+
+.card-body {
+    min-height: 152px;
+    padding: 10px 12px 12px;
+}
+
+.card-title {
+    margin-bottom: 6px;
+    color: #1d4ed8;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.card-text {
+    margin-bottom: 10px;
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.btn-dialog {
+    width: 100%;
+    min-height: 34px;
+    border: 0;
+    border-radius: 5px;
+    background: var(--hong);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.accordion {
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+.accordion-item {
+    border: 0;
+}
+
+.accordion-item + .accordion-item {
+    border-top: 1px solid #e2e8f0;
+}
+
+.accordion-header {
+    margin: 0;
+}
+
+.accordion-button {
+    width: 100%;
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    border: 0;
+    background: var(--xanh-nhat);
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    cursor: pointer;
+}
+
+.accordion-button::after {
+    content: "⌃";
+    margin-left: 12px;
+    font-size: 16px;
+}
+
+.accordion-button.collapsed {
+    background: #f8fafc;
+    color: #475569;
+}
+
+.accordion-button.collapsed::after {
+    content: "⌄";
+}
+
+.accordion-collapse {
+    display: none;
+}
+
+.accordion-collapse.show {
+    display: block;
+}
+
+.accordion-body {
+    padding: 12px 14px;
+    color: #475569;
+    font-size: 13px;
+}
+
+.dialog-dia-danh {
+    width: min(460px, calc(100% - 32px));
+    border: 0;
+    border-radius: 10px;
+    padding: 22px;
+    color: var(--chu);
+    box-shadow: 0 18px 50px rgba(15, 23, 42, 0.28);
+}
+
+.dialog-dia-danh::backdrop {
+    background: rgba(15, 23, 42, 0.55);
+}
+
+.dialog-dia-danh h2 {
+    margin: 0 0 10px;
+    color: var(--hong);
+    font-size: 20px;
+}
+
+.dialog-dia-danh p {
+    line-height: 1.6;
+}
+
+.nut-dong {
+    float: right;
+    border: 0;
+    border-radius: 5px;
+    padding: 8px 14px;
+    background: #64748b;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+@media (max-width: 767.98px) {
+    .card-img-top {
+        height: 180px;
+    }
+
+    .card-body {
+        min-height: 140px;
+    }
+}

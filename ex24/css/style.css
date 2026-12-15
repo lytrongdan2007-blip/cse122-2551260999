@@ -1,0 +1,171 @@
+:root {
+    --nen: #f8fafc;
+    --the: #ffffff;
+    --chu: #1e293b;
+    --chu-phu: #64748b;
+    --vien: #e2e8f0;
+    --cham: #4f46e5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--nen);
+    color: var(--chu);
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.bang-gia {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 48px 24px;
+}
+
+.noi-bang-gia {
+    width: min(1080px, 100%);
+}
+
+.tieu-de-bang-gia {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.tieu-de-bang-gia h1 {
+    margin: 0 0 8px;
+    color: #243447;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.tieu-de-bang-gia p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.luoi-goi {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    gap: 24px;
+}
+
+.plan {
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    padding: 30px 28px 28px;
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    background: var(--the);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.plan.hot {
+    position: relative;
+    border: 2px solid var(--cham);
+    box-shadow: 0 16px 34px rgba(79, 70, 229, 0.22);
+    transform: translateY(-10px);
+}
+
+.dau-goi {
+    text-align: center;
+}
+
+.ten-goi {
+    margin: 0 0 8px;
+    color: var(--chu);
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.cap-goi {
+    margin: 0 0 18px;
+    color: var(--chu-phu);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.plan.hot .cap-goi {
+    color: var(--cham);
+}
+
+.gia {
+    margin: 0 0 24px;
+    color: var(--chu);
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.gia span {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.quyen-loi {
+    flex: 1;
+    margin: 0 0 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.quyen-loi li {
+    position: relative;
+    padding: 9px 8px 9px 26px;
+    border-bottom: 1px solid #f1f5f9;
+    line-height: 1.35;
+}
+
+.quyen-loi li::before {
+    content: "✓";
+    position: absolute;
+    left: 4px;
+    color: var(--cham);
+    font-weight: 800;
+}
+
+.nut-goi {
+    width: 100%;
+    min-height: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--cham);
+    border-radius: 8px;
+    color: var(--cham);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.plan.hot .nut-goi {
+    border-color: var(--cham);
+    background: var(--cham);
+    color: #ffffff;
+}
+
+.nut-goi:hover,
+.nut-goi:focus-visible {
+    filter: brightness(0.94);
+}
+
+@media (max-width: 768px) {
+    .bang-gia {
+        place-items: start center;
+        padding: 32px 16px;
+    }
+
+    .luoi-goi {
+        grid-template-columns: 1fr;
+        max-width: 420px;
+    }
+
+    .plan.hot {
+        transform: none;
+    }
+}

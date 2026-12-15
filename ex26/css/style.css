@@ -1,0 +1,221 @@
+:root {
+    --nen-trang: #f3f4f6;
+    --xanh-la: #16a34a;
+    --xanh-nhat: #dcfce7;
+    --xanh-vien: #86efac;
+    --chu: #1f2937;
+    --vien: #d1d5db;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.bg-1 {
+    min-height: 100vh;
+    background: var(--nen-trang);
+    color: var(--chu);
+}
+
+body.py-7 {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+
+.club-card {
+    max-width: 720px;
+    overflow: hidden;
+    border: 0;
+    border-radius: 8px;
+}
+
+.club.club-card {
+    margin-top: 1.5rem;
+}
+
+.card-header.bg-success {
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    border: 0;
+    background: #21c267 !important;
+    color: #ffffff !important;
+}
+
+.card-header.fs-lg {
+    font-size: 16px;
+}
+
+.club-card .card-body.p-7 {
+    padding: 1.5rem;
+}
+
+.row.g-5 {
+    --gap: 1rem;
+}
+
+.form-field {
+    display: grid;
+    grid-template-rows: auto auto;
+    gap: 0.5rem;
+}
+
+.form-label {
+    margin-bottom: 0;
+}
+
+.form-label.fw-semibold,
+.fw-semibold {
+    font-weight: 600;
+}
+
+.form-control {
+    width: 100%;
+    min-height: 42px;
+    padding: 8px 10px;
+    border: 1px solid var(--vien);
+    border-radius: 7px;
+    background: #ffffff;
+    color: var(--chu);
+    font: inherit;
+}
+
+textarea.form-control {
+    resize: vertical;
+}
+
+.form-control:focus {
+    border-color: #86b7fe;
+    outline: 3px solid rgba(13, 110, 253, 0.16);
+}
+
+select.form-control {
+    appearance: auto;
+}
+
+fieldset.form-group {
+    border: 0;
+}
+
+fieldset legend {
+    margin-bottom: 0.5rem;
+}
+
+.d-flex {
+    display: flex;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.gap-7 {
+    gap: 1.5rem;
+}
+
+.radio-field,
+.check-field {
+    grid-template-columns: 18px auto;
+    grid-template-rows: auto;
+    align-items: center;
+    gap: 6px;
+}
+
+.radio,
+.check {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    accent-color: var(--xanh-la);
+}
+
+.radio-field label,
+.check-field label {
+    cursor: pointer;
+}
+
+.text-end {
+    text-align: right;
+}
+
+.me-3 {
+    margin-right: 1rem;
+}
+
+.btn-solid {
+    min-height: 38px;
+    padding: 7px 14px;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.theme-secondary {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.theme-success {
+    background: #21c267;
+    color: #ffffff;
+}
+
+.alert.theme-success {
+    border: 1px solid var(--xanh-vien);
+    background: var(--xanh-nhat);
+    color: #166534;
+}
+
+.mt-5 {
+    margin-top: 1rem;
+}
+
+.mb-0 {
+    margin-bottom: 0;
+}
+
+.d-none {
+    display: none !important;
+}
+
+.md\:col-6,
+.col-12 {
+    width: 100%;
+}
+
+[data-bs-validate] :user-invalid {
+    border-color: #dc2626;
+}
+
+@media (min-width: 768px) {
+    .md\:col-6 {
+        width: calc(50% - 0.5rem);
+    }
+
+    #frmClb.row {
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 1rem;
+        row-gap: 1rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .club.club-card {
+        margin-top: 0;
+    }
+
+    .club-card .card-body.p-7 {
+        padding: 1.25rem;
+    }
+
+    .gap-7 {
+        gap: 0.75rem 1rem;
+    }
+
+    .text-end {
+        display: flex;
+        justify-content: flex-end;
+    }
+}

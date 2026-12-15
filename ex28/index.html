@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trình chiếu ảnh và tab hành trình du lịch">
+    <title>Khám phá điểm đến</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="trang-du-lich">
+        <h1>Khám phá điểm đến</h1>
+
+        <section class="carousel-khu" aria-label="Trình chiếu điểm đến">
+            <div class="carousel-scroll" id="carousel-anh">
+                <article class="slide">
+                    <img src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long">
+                    <div class="caption">
+                        <strong>Vịnh Hạ Long</strong>
+                        <span>Kỳ quan thiên nhiên thế giới</span>
+                    </div>
+                </article>
+
+                <article class="slide">
+                    <img src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng">
+                    <div class="caption">
+                        <strong>Hang Sơn Đoòng</strong>
+                        <span>Hang động tự nhiên lớn nhất thế giới</span>
+                    </div>
+                </article>
+
+                <article class="slide">
+                    <img src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc">
+                    <div class="caption">
+                        <strong>Thác Bản Giốc</strong>
+                        <span>Thác nước hùng vĩ vùng biên giới</span>
+                    </div>
+                </article>
+            </div>
+
+            <button class="nut-chuyen nut-trai" type="button" data-carousel="prev" aria-label="Ảnh trước">‹</button>
+            <button class="nut-chuyen nut-phai" type="button" data-carousel="next" aria-label="Ảnh tiếp theo">›</button>
+
+            <div class="dau-so" aria-label="Chỉ báo slide">
+                <button class="active" type="button" data-slide="0" aria-label="Slide 1"></button>
+                <button type="button" data-slide="1" aria-label="Slide 2"></button>
+                <button type="button" data-slide="2" aria-label="Slide 3"></button>
+            </div>
+        </section>
+
+        <nav class="nav-pills mb-2" aria-label="Thông tin hành trình">
+            <button class="nav-pill active" type="button" data-tab="gioi-thieu">Giới thiệu</button>
+            <button class="nav-pill" type="button" data-tab="lich-trinh">Lịch trình</button>
+            <button class="nav-pill" type="button" data-tab="chi-phi">Chi phí</button>
+        </nav>
+
+        <section class="tab-noi-dung">
+            <div class="tab-pane active" id="gioi-thieu">
+                Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.
+            </div>
+            <div class="tab-pane" id="lich-trinh">
+                Hạ Long – Sơn Đoòng – Bản Giốc trong chuỗi hành trình 7 ngày 6 đêm.
+            </div>
+            <div class="tab-pane" id="chi-phi">
+                Chi phí trọn gói từ 8.990.000 đồng/người, bao gồm lưu trú và xe di chuyển.
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

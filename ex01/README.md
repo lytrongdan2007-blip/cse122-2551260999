@@ -1,32 +1,39 @@
 # Bài tập 01
 
-## Mô tả
+## Giới thiệu
 
-Trang HTML trình bày bài thơ "Bốn mùa".
-Giao diện sử dụng khung nền vàng nhạt, tiêu đề hồng đỏ và ba khổ thơ có màu xanh hoặc đỏ.
-Trang có đường kẻ xanh dương và bố cục co giãn trên màn hình nhỏ.
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
 
 ## Cấu trúc thư mục
 
 ```text
 ex01/
 ├── index.html
-└── css/
-    └── style.css
+├── README.md
+├── css/
+│   └── style.css
+└── images/
+    └── screenshot.png
 ```
 
 ## Cách chạy
 
-1. Mở thư mục `ex01`.
-2. Mở tệp `index.html` bằng trình duyệt web.
-3. Có thể dùng tiện ích Live Server trong VS Code để xem trang.
+Mở trực tiếp tệp `ex01/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
 
-## Ảnh chụp giao diện
+## Công nghệ sử dụng
 
-Mở `ex01/index.html` trên trình duyệt để xem giao diện và chụp ảnh kết quả.
-Ảnh chụp chưa được đính kèm trong repository.
+- HTML5
+- CSS3
 
-## Thông tin sinh viên
+## Các hiệu ứng giao diện
 
-- Mã sinh viên: `2551260999`.
-- Họ và tên: Lý Trọng Đàn
+- Bố cục Flexbox
+- Thiết kế Responsive
+
+## Ảnh mô tả bài 01
+![Ảnh mô tả bài 01](images/screenshot.png)
+## Tác giả
+
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

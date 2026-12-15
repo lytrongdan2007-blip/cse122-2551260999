@@ -1,13 +1,12 @@
 # Bài tập 08
 
-## Mô tả
-Trang “Ai? Cái gì? Ở đâu?” tổng hợp nhiều chuyên mục.
-Trang được xây dựng bằng HTML ngữ nghĩa và CSS thuần.
-Bố cục gồm thanh tiêu đề, menu dọc và vùng bài viết.
-Giao diện tương thích với màn hình máy tính và thiết bị di động.
-Các liên kết menu cho phép cuộn nhanh đến từng chuyên mục.
+## Giới thiệu
+
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
 
 ## Cấu trúc thư mục
+
 ```text
 ex08/
 ├── index.html
@@ -15,30 +14,34 @@ ex08/
 ├── css/
 │   └── style.css
 └── images/
+    ├── Am_thuc.jpg
+    ├── comtrua.jpg
+    ├── Nhac_dan_ca.jpg
+    ├── nhac_thieu_nhi.jpg
+    ├── nosmoke.jpg
+    ├── screenshot.png
+    ├── Suc_khoe_03.jpg
+    └── traucau.jpg
 ```
 
-## Chuyên mục
-- Tình yêu và gia đình
-- Sức khỏe
-- Du lịch
-- Ẩm thực
-- Âm nhạc
-
 ## Cách chạy
-Mở trực tiếp tệp `ex08/index.html` bằng trình duyệt.
-Trong Visual Studio Code, có thể dùng Live Server.
-Không cần cài đặt thư viện hoặc chạy máy chủ riêng.
+
+Mở trực tiếp tệp `ex08/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
 
 ## Công nghệ sử dụng
+
 - HTML5
 - CSS3
+
+## Các hiệu ứng giao diện
+
 - Bố cục Flexbox
 - Thiết kế Responsive
+- Hiệu ứng hover
 
-## Ảnh chụp giao diện
-Chưa đính kèm ảnh chụp; có thể chụp màn hình sau khi chạy trang.
+## Ảnh mô tả bài 08
+![Ảnh mô tả bài 08](images/screenshot.png)
+## Tác giả
 
-## Thông tin sinh viên
-- Mã sinh viên: 2551260999
-- Họ và tên: Lý Trọng Đàn
-- Lớp: CSE122
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

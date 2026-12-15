@@ -1,0 +1,158 @@
+:root {
+    --nen-trang: #fff7ed;
+    --trang: #ffffff;
+    --vien-khung: #fed7aa;
+    --vien-mac-dinh: #93c5fd;
+    --do: #dc2626;
+    --do-nhat: #fef2f2;
+    --xanh: #16a34a;
+    --cam-dam: #c2410c;
+    --chu: #1e293b;
+    --chu-phu: #64748b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 32px 16px;
+    background: var(--nen-trang);
+    color: var(--chu);
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.khung-trang {
+    width: 100%;
+    display: grid;
+    place-items: center;
+}
+
+.the-dang-ky {
+    width: min(560px, 100%);
+    padding: 28px 32px 30px;
+    border: 1px solid var(--vien-khung);
+    border-radius: 12px;
+    background: var(--trang);
+    box-shadow: 0 12px 34px rgba(154, 52, 18, 0.12);
+}
+
+.the-dang-ky h1 {
+    margin: 0;
+    color: #c2410c;
+    font-size: 23px;
+    line-height: 1.2;
+}
+
+.mo-ta {
+    margin: 8px 0 20px;
+    color: var(--chu-phu);
+    font-size: 15px;
+}
+
+.truong {
+    margin-bottom: 12px;
+}
+
+.truong label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.truong input {
+    width: 100%;
+    height: 43px;
+    padding: 0 12px;
+    border: 2px solid var(--vien-mac-dinh);
+    border-radius: 7px;
+    background: var(--trang);
+    color: #111827;
+    font: inherit;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 120ms ease, background-color 120ms ease, box-shadow 120ms ease;
+}
+
+.truong input:focus {
+    box-shadow: 0 0 0 3px rgba(147, 197, 253, 0.25);
+}
+
+.truong input.loi {
+    border-color: var(--do);
+    background: var(--do-nhat);
+}
+
+.truong input.loi:focus {
+    box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.12);
+}
+
+.truong input.ok {
+    border-color: var(--xanh);
+    background: var(--trang);
+}
+
+.truong input.ok:focus {
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12);
+}
+
+.thong-bao {
+    min-height: 21px;
+    margin-top: 4px;
+    font-size: 14px;
+    line-height: 21px;
+}
+
+.thong-bao.loi {
+    color: var(--do);
+}
+
+.thong-bao.ok {
+    color: var(--xanh);
+}
+
+.the-dang-ky button {
+    width: 100%;
+    height: 46px;
+    margin-top: 10px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--cam-dam);
+    color: #ffffff;
+    font: inherit;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 120ms ease, transform 120ms ease;
+}
+
+.the-dang-ky button:hover {
+    background: #9a3412;
+}
+
+.the-dang-ky button:active {
+    transform: translateY(1px);
+}
+
+.the-dang-ky button:focus-visible,
+.truong input:focus-visible {
+    outline: 3px solid #fdba74;
+    outline-offset: 2px;
+}
+
+@media (max-width: 540px) {
+    body {
+        padding: 16px 10px;
+    }
+
+    .the-dang-ky {
+        padding: 24px 20px;
+    }
+}

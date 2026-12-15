@@ -1,12 +1,12 @@
 # Bài tập 13
 
-## Description
-Trang đồng hồ số điện tử cập nhật theo thời gian thực.
-Đồng hồ sử dụng ảnh chữ số 0 đến 9 để hiển thị giờ, phút và giây.
-Hai dấu hai chấm chuyển sáng tắt bằng CSS animation.
-Lời chào thay đổi theo buổi sáng, chiều hoặc tối.
+## Giới thiệu
+
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
 
 ## Cấu trúc thư mục
+
 ```text
 ex13/
 ├── index.html
@@ -16,39 +16,38 @@ ex13/
 ├── js/
 │   └── script.js
 └── images/
-    ├── 00.gif đến 09.gif
-    └── haicham.gif
+    ├── 00.gif
+    ├── 01.gif
+    ├── 02.gif
+    ├── 03.gif
+    ├── 04.gif
+    ├── 05.gif
+    ├── 06.gif
+    ├── 07.gif
+    ├── 08.gif
+    ├── 09.gif
+    ├── haicham.gif
+    └── screenshot.png
 ```
 
+## Cách chạy
+
+Mở trực tiếp tệp `ex13/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
+
 ## Công nghệ sử dụng
+
 - HTML5
 - CSS3
 - JavaScript
-- setInterval
-- CSS Variables
-- CSS Animation
+
+## Các hiệu ứng giao diện
+
+- Bố cục Flexbox
 - Thiết kế Responsive
 
-## Installation
-Không cần cài đặt thư viện hoặc framework.
-Tải hoặc clone repository về máy.
+## Ảnh mô tả bài 13
+![Ảnh mô tả bài 13](images/screenshot.png)
+## Tác giả
 
-## Usage
-Mở trực tiếp tệp `ex13/index.html` bằng trình duyệt.
-Trong Visual Studio Code, có thể dùng tiện ích Live Server.
-Đồng hồ tự cập nhật sau mỗi giây.
-Lời chào tự thay đổi theo giờ hiện tại.
-
-## Giao diện
-- Khung đồng hồ nền đen.
-- Sáu ảnh chữ số hiển thị HH:MM:SS.
-- Hai dấu hai chấm nhấp nháy.
-- Hộp lời chào nền trắng.
-- Giao diện co gọn trên màn hình nhỏ.
-
-## Ảnh chụp giao diện
-Chưa đính kèm ảnh chụp; có thể chụp màn hình sau khi chạy trang.
-
-## Author
-- Mã sinh viên: 2551260999
-- Họ và tên: Lý Trọng Đàn
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

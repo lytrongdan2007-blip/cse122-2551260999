@@ -1,0 +1,280 @@
+:root {
+    --nen-xam: #f3f4f6;
+    --sidebar: #1f2937;
+    --vien: #e5e7eb;
+    --primary: #2563eb;
+    --success: #22c55e;
+    --warning: #facc15;
+    --danger: #ef4444;
+    --info: #0ea5e9;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body.bg-1 {
+    min-height: 100vh;
+    background: var(--nen-xam);
+    color: #1f2937;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-fluid.px-0 {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.row.g-0 {
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.sidebar {
+    width: 230px;
+    flex: 0 0 230px;
+    min-height: 100vh;
+    background: var(--sidebar);
+}
+
+.bg-inverse {
+    background: var(--sidebar);
+}
+
+.fg-white {
+    color: #ffffff;
+}
+
+.fg-opacity-50 {
+    opacity: 0.5;
+}
+
+.sidebar h1 {
+    border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.sidebar .nav-link {
+    min-height: 42px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: flex-start;
+    padding: 10px 12px;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.sidebar .nav-link.active {
+    background: var(--primary);
+    color: #ffffff;
+    opacity: 1;
+}
+
+.sidebar .nav-link.rounded {
+    border-radius: 6px;
+}
+
+.main.col,
+main.col {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+main.p-7,
+.p-7 {
+    padding: 1.5rem;
+}
+
+.phan-dau h2 {
+    color: #1f2937;
+}
+
+.btn-solid {
+    min-height: 36px;
+    border: 0;
+    border-radius: 6px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-sm {
+    padding: 7px 12px;
+    font-size: 12px;
+}
+
+.theme-primary {
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.theme-success {
+    background: var(--success);
+    color: #ffffff;
+}
+
+.theme-warning {
+    background: var(--warning);
+    color: #4a3900;
+}
+
+.theme-danger {
+    background: var(--danger);
+    color: #ffffff;
+}
+
+.theme-info {
+    background: var(--info);
+    color: #ffffff;
+}
+
+.card {
+    overflow: hidden;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.card-body {
+    padding: 16px;
+}
+
+.text-sm {
+    font-size: 13px;
+}
+
+.fg-3 {
+    color: #94a3b8;
+}
+
+.fg-primary {
+    color: var(--primary);
+}
+
+.fg-success {
+    color: #16a34a;
+}
+
+.fg-warning {
+    color: #e7a008;
+}
+
+.fg-danger {
+    color: var(--danger);
+}
+
+.card-body h3 {
+    margin: 8px 0 12px;
+    font-size: 28px;
+}
+
+.progress {
+    --bs-progress-height: 6px;
+    height: var(--bs-progress-height);
+    overflow: hidden;
+    border-radius: 999px;
+    background: #e5e7eb;
+}
+
+.progress-bar {
+    height: 100%;
+}
+
+.card-header {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--vien);
+}
+
+.bg-white {
+    background: #ffffff;
+}
+
+.list-group {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.list-group-item {
+    min-height: 46px;
+    display: flex;
+    padding: 10px 16px;
+    border-bottom: 1px solid var(--vien);
+}
+
+.list-group-item:last-child {
+    border-bottom: 0;
+}
+
+.list-group-item.d-flex {
+    align-items: center;
+    justify-content: space-between;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 23px;
+    padding: 4px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.row.g-5 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.row.g-5.mb-7 {
+    margin-bottom: 1.5rem;
+}
+
+.md\:col-3 {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .md\:col-3 {
+        width: calc(25% - 0.75rem);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .row.g-0 {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-basis: auto;
+        min-height: auto;
+    }
+
+    .sidebar .nav {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 4px;
+    }
+
+    main.p-7 {
+        padding: 1.25rem 1rem;
+    }
+
+    .phan-dau {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar .nav {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .phan-dau h2 {
+        font-size: 20px;
+    }
+}

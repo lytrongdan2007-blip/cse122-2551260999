@@ -1,12 +1,12 @@
 # Bài tập 11
 
-## Mô tả
-Trang thư viện ảnh các danh thắng tiêu biểu của Việt Nam.
-Bài sử dụng thẻ `figure` và `figcaption` để mô tả từng hình ảnh.
-Các hình được bố trí thành lưới ba cột trên màn hình lớn.
-Giao diện chuyển thành hai cột hoặc một cột trên thiết bị nhỏ.
+## Giới thiệu
+
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
 
 ## Cấu trúc thư mục
+
 ```text
 ex11/
 ├── index.html
@@ -19,33 +19,27 @@ ex11/
     ├── 3-thac-ban-gioc.jpg
     ├── 4-fansipan.jpg
     ├── 5-mekong.jpg
-    └── 6-phong-nha.jpg
+    ├── 6-phong-nha.jpg
+    └── screenshot.png
 ```
 
 ## Cách chạy
-Mở trực tiếp tệp `ex11/index.html` bằng trình duyệt.
-Trong Visual Studio Code, có thể dùng tiện ích Live Server.
-Không cần cài đặt thư viện hoặc máy chủ backend.
+
+Mở trực tiếp tệp `ex11/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
 
 ## Công nghệ sử dụng
+
 - HTML5
 - CSS3
-- CSS Grid
-- Thẻ figure và figcaption
-- CSS Variables
+
+## Các hiệu ứng giao diện
+
+- Bố cục Grid
 - Thiết kế Responsive
 
-## Danh sách danh thắng
-1. Vịnh Hạ Long
-2. Hang Sơn Đoòng
-3. Thác Bản Giốc
-4. Fansipan
-5. Đồng bằng sông Cửu Long
-6. Động Phong Nha
+## Ảnh mô tả bài 11
+![Ảnh mô tả bài 11](images/screenshot.png)
+## Tác giả
 
-## Ảnh chụp giao diện
-Chưa đính kèm ảnh chụp; có thể chụp màn hình sau khi chạy trang.
-
-## Thông tin sinh viên
-- Mã sinh viên: 2551260999
-- Họ và tên: Lý Trọng Đàn
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

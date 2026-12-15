@@ -1,11 +1,12 @@
 # Bài tập 09
 
-## Description
-Trang CV cá nhân trực tuyến của một sinh viên ngành Công nghệ thông tin.
-Trang trình bày thông tin liên hệ, giới thiệu bản thân, kỹ năng, học vấn và liên kết.
-Bố cục sử dụng hai cột trên màn hình lớn và chuyển sang một cột trên thiết bị di động.
+## Giới thiệu
+
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
 
 ## Cấu trúc thư mục
+
 ```text
 ex09/
 ├── index.html
@@ -13,32 +14,29 @@ ex09/
 ├── css/
 │   └── style.css
 └── images/
+    └── screenshot.png
 ```
 
+## Cách chạy
+
+Mở trực tiếp tệp `ex09/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
+
 ## Công nghệ sử dụng
+
 - HTML5
 - CSS3
-- CSS Grid
-- CSS Flexbox
-- CSS Variables
+
+## Các hiệu ứng giao diện
+
+- Bố cục Grid
+- Bố cục Flexbox
 - Thiết kế Responsive
+- Hiệu ứng hover
+- Chuyển động bằng transition
 
-## Usage
-Mở trực tiếp tệp `ex09/index.html` bằng trình duyệt.
-Trong Visual Studio Code, có thể dùng tiện ích Live Server.
-Không cần cài đặt thư viện hoặc máy chủ backend.
+## Ảnh mô tả bài 09
+![Ảnh mô tả bài 09](images/screenshot.png)
+## Tác giả
 
-## Giao diện
-- Cột trái có nền xanh gradient và thông tin liên hệ.
-- Avatar hiển thị tên viết tắt.
-- Cột phải trình bày nội dung CV thành các mục.
-- Kỹ năng hiển thị dạng thẻ viên thuốc.
-- Kỹ năng đổi màu khi di chuột.
-- Bố cục chuyển sang một cột ở màn hình dưới 768px.
-
-## Ảnh chụp giao diện
-Chưa đính kèm ảnh chụp; có thể chụp màn hình sau khi chạy trang.
-
-## Author
-- Mã sinh viên: 2551260999
-- Họ và tên: Lý Trọng Đàn
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh bằng CSS3 và SVG Filter">
+    <title>Hiệu ứng ảnh CSS3 và SVG Filter</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <main class="phong-thi-nghiem">
+        <section class="khung-anh" aria-label="Khu vực trưng bày ảnh">
+            <div class="nen-anh">
+                <img id="anh-hieu-ung" src="images/hoahong.gif" alt="Bông hoa hồng" width="320" height="240">
+            </div>
+            <p class="chu-anh">Special For You</p>
+        </section>
+
+        <nav class="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+            <button type="button" class="nut-hieu-ung chon" data-effect="gray">Gray</button>
+            <button type="button" class="nut-hieu-ung" data-effect="xray">Xray</button>
+            <button type="button" class="nut-hieu-ung" data-effect="invert">Invert</button>
+            <button type="button" class="nut-hieu-ung" data-effect="flip-h">Flip H</button>
+            <button type="button" class="nut-hieu-ung" data-effect="flip-v">Flip V</button>
+            <button type="button" class="nut-hieu-ung" data-effect="glow">Glow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="shadow">Shadow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="bold-shadow">Bold Shadow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="drop-shadow">DropShadow</button>
+            <button type="button" class="nut-hieu-ung" data-effect="blur">Blur</button>
+            <button type="button" class="nut-hieu-ung" data-effect="wave">Wave</button>
+            <button type="button" class="nut-hieu-ung" data-effect="mask">Mask</button>
+            <button type="button" class="nut-hieu-ung" data-effect="alpha">Alpha</button>
+        </nav>
+    </main>
+</body>
+</html>

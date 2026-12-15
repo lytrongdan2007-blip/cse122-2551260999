@@ -1,11 +1,12 @@
 # Bài tập 14
 
-## Description
-Trang chuyên đề giới thiệu 6 kỳ quan thiên nhiên Việt Nam.
-Dữ liệu được lưu trong JavaScript và tạo thành thẻ động khi trang tải.
-Giao diện gồm header xanh, tiêu đề vàng và lưới 3 × 2 trên màn hình lớn.
+## Giới thiệu
+
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
 
 ## Cấu trúc thư mục
+
 ```text
 ex14/
 ├── index.html
@@ -20,45 +21,30 @@ ex14/
     ├── 3-thac-ban-gioc.jpg
     ├── 4-fansipan.jpg
     ├── 5-mekong.jpg
-    └── 6-phong-nha.jpg
+    ├── 6-phong-nha.jpg
+    └── screenshot.png
 ```
 
+## Cách chạy
+
+Mở trực tiếp tệp `ex14/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
+
 ## Công nghệ sử dụng
+
 - HTML5
 - CSS3
 - JavaScript
-- DOM API
-- CSS Grid
-- CSS Variables
+
+## Các hiệu ứng giao diện
+
+- Bố cục Grid
 - Thiết kế Responsive
+- Hiệu ứng hover
+- Chuyển động bằng transition
 
-## Installation
-Không cần cài đặt thư viện hoặc framework.
-Tải hoặc clone repository về máy.
+## Ảnh mô tả bài 14
+![Ảnh mô tả bài 14](images/screenshot.png)
+## Tác giả
 
-## Usage
-Mở trực tiếp tệp `ex14/index.html` bằng trình duyệt.
-Trong Visual Studio Code, có thể dùng tiện ích Live Server.
-Trang sẽ tự tạo sáu thẻ kỳ quan bằng JavaScript.
-
-## Danh sách kỳ quan
-1. Vịnh Hạ Long
-2. Hang Sơn Đoòng
-3. Thác Bản Giốc
-4. Fansipan
-5. Đồng bằng sông Cửu Long
-6. Động Phong Nha
-
-## Giao diện
-- Header nền xanh lá và tiêu đề vàng.
-- Đoạn dẫn nhập in nghiêng.
-- Thẻ kỳ quan có ảnh, tiêu đề đánh số và mô tả.
-- Hiệu ứng nổi khi di chuột hoặc focus.
-- Lưới chuyển từ ba cột sang hai cột và một cột.
-
-## Ảnh chụp giao diện
-Chưa đính kèm ảnh chụp; có thể chụp màn hình sau khi chạy trang.
-
-## Author/Contact
-- Mã sinh viên: 2551260999
-- Họ và tên: Lý Trọng Đàn
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

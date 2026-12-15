@@ -1,12 +1,12 @@
 # Bài tập 10
 
-## Mô tả
-Trang biểu mẫu liên hệ khách hàng sử dụng HTML5 Form.
-Bài gồm tiêu đề, họ tên, email, số điện thoại, chủ đề và nội dung.
-Biểu mẫu có hộp kiểm đồng ý, nút gửi liên hệ và nút nhập lại.
-Giao diện sử dụng bố cục hai cột trên màn hình lớn.
+## Giới thiệu
+
+Trang bài tập được xây dựng bằng HTML và CSS, trình bày nội dung theo đúng yêu cầu đề bài.
+Giao diện sử dụng bố cục, màu sắc và tài nguyên phù hợp với nội dung bài học.
 
 ## Cấu trúc thư mục
+
 ```text
 ex10/
 ├── index.html
@@ -14,39 +14,29 @@ ex10/
 ├── css/
 │   └── style.css
 └── images/
+    └── screenshot.png
 ```
 
-## Các trường biểu mẫu
-- Họ và tên, bắt buộc nhập.
-- Email, bắt buộc nhập và kiểm tra định dạng email.
-- Số điện thoại hỗ trợ bàn phím số.
-- Chủ đề chọn từ danh sách.
-- Nội dung liên hệ, bắt buộc nhập.
-- Hộp kiểm nhận email phản hồi.
+## Cách chạy
+
+Mở trực tiếp tệp `ex10/index.html` bằng trình duyệt. Trong Visual Studio Code có thể dùng Live Server, không cần cài đặt máy chủ riêng.
 
 ## Công nghệ sử dụng
+
 - HTML5
 - CSS3
-- CSS Grid
-- CSS Flexbox
-- CSS Variables
-- Responsive Media Query
 
-## Cách chạy
-Mở trực tiếp tệp `ex10/index.html` bằng trình duyệt.
-Trong Visual Studio Code, có thể dùng tiện ích Live Server.
-Biểu mẫu là giao diện tĩnh nên không gửi dữ liệu đến máy chủ.
+## Các hiệu ứng giao diện
 
-## Giao diện
-- Dải tiêu đề nền xanh ngọc.
-- Hai hàng thông tin hiển thị hai cột.
-- Ô nhập đổi viền màu khi được focus.
-- Hai nút Gửi liên hệ và Nhập lại.
-- Trên màn hình dưới 600px, trường và nút chuyển sang một cột.
+- Bố cục Grid
+- Bố cục Flexbox
+- Thiết kế Responsive
+- Hiệu ứng hover
+- Chuyển động bằng transition
 
-## Ảnh chụp giao diện
-Chưa đính kèm ảnh chụp; có thể chụp màn hình sau khi chạy trang.
-
+## Ảnh mô tả bài 10
+![Ảnh mô tả bài 10](images/screenshot.png)
 ## Tác giả
-- Mã sinh viên: 2551260999
-- Họ và tên: Lý Trọng Đàn
+
+- Mã sinh viên: `2551260999`
+- Họ tên: Lý Trọng Đàn

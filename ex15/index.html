@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng máy tính bỏ túi với HTML, CSS và JavaScript">
+    <title>Máy tính bỏ túi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="ung-dung">
+        <section class="may-tinh" aria-label="Máy tính bỏ túi">
+            <div class="man-hinh" aria-live="polite" aria-atomic="true">
+                <div class="phep-tinh" id="phep-tinh">0</div>
+                <div class="ket-qua" id="ket-qua">0</div>
+            </div>
+
+            <div class="ban-phim" aria-label="Bàn phím máy tính">
+                <button class="nut xoa" type="button" data-value="C" aria-label="Xóa sạch màn hình">C</button>
+                <button class="nut phep-toan" type="button" data-value="(" aria-label="Mở ngoặc">(</button>
+                <button class="nut phep-toan" type="button" data-value=")" aria-label="Đóng ngoặc">)</button>
+                <button class="nut phep-toan" type="button" data-value="÷" aria-label="Chia">÷</button>
+
+                <button class="nut so" type="button" data-value="7">7</button>
+                <button class="nut so" type="button" data-value="8">8</button>
+                <button class="nut so" type="button" data-value="9">9</button>
+                <button class="nut phep-toan" type="button" data-value="×" aria-label="Nhân">×</button>
+
+                <button class="nut so" type="button" data-value="4">4</button>
+                <button class="nut so" type="button" data-value="5">5</button>
+                <button class="nut so" type="button" data-value="6">6</button>
+                <button class="nut phep-toan" type="button" data-value="−" aria-label="Trừ">−</button>
+
+                <button class="nut so" type="button" data-value="1">1</button>
+                <button class="nut so" type="button" data-value="2">2</button>
+                <button class="nut so" type="button" data-value="3">3</button>
+                <button class="nut phep-toan" type="button" data-value="+" aria-label="Cộng">+</button>
+
+                <button class="nut so nut-0" type="button" data-value="0">0</button>
+                <button class="nut so" type="button" data-value="." aria-label="Dấu thập phân">.</button>
+                <button class="nut phep-toan" type="button" data-value="%" aria-label="Phần trăm">%</button>
+
+                <button class="nut bang" type="button" data-value="=" aria-label="Tính kết quả">=</button>
+            </div>
+        </section>
+    </main>
+    <script src="js/script.js"></script>
+</body>
+</html>
