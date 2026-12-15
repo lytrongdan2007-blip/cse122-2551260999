@@ -32,7 +32,7 @@ Mở trực tiếp tệp `ex01/index.html` bằng trình duyệt. Trong Visual S
 - Thiết kế Responsive
 
 ## Ảnh mô tả bài 01
-![Ảnh mô tả bài 01](images/screenshot.png)
+<img src="images/screenshot.png" alt="Ảnh mô tả bài 01" width="750" loading="lazy">
 ## Tác giả
 
 - Mã sinh viên: `2551260999`

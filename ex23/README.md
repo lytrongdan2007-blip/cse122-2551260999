@@ -41,7 +41,7 @@ Mở trực tiếp tệp `ex23/index.html` bằng trình duyệt. Trong Visual S
 - Chuyển động bằng transition
 
 ## Ảnh mô tả bài 23
-![Ảnh mô tả bài 23](images/screenshot.png)
+<img src="images/screenshot.png" alt="Ảnh mô tả bài 23" width="747" loading="lazy">
 ## Tác giả
 
 - Mã sinh viên: `2551260999`

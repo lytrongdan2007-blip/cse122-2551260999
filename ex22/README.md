@@ -38,7 +38,7 @@ Mở trực tiếp tệp `ex22/index.html` bằng trình duyệt. Trong Visual S
 - Chuyển động bằng transition
 
 ## Ảnh mô tả bài 22
-![Ảnh mô tả bài 22](images/screenshot.png)
+<img src="images/screenshot.png" alt="Ảnh mô tả bài 22" width="641" loading="lazy">
 ## Tác giả
 
 - Mã sinh viên: `2551260999`

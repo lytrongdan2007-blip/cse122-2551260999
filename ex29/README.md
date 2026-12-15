@@ -37,7 +37,7 @@ Mở trực tiếp tệp `ex29/index.html` bằng trình duyệt. Trong Visual S
 - Hiệu ứng hover
 
 ## Ảnh mô tả bài 29
-![Ảnh mô tả bài 29](images/screenshot.png)
+<img src="images/screenshot.png" alt="Ảnh mô tả bài 29" width="652" loading="lazy">
 ## Tác giả
 
 - Mã sinh viên: `2551260999`

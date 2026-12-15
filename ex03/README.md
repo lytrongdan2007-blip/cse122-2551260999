@@ -33,7 +33,7 @@ Mở trực tiếp tệp `ex03/index.html` bằng trình duyệt. Trong Visual S
 - Thiết kế Responsive
 
 ## Ảnh mô tả bài 03
-![Ảnh mô tả bài 03](images/screenshot.png)
+<img src="images/screenshot.png" alt="Ảnh mô tả bài 03" width="750" loading="lazy">
 ## Tác giả
 
 - Mã sinh viên: `2551260999`

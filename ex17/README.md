@@ -37,7 +37,7 @@ Mở trực tiếp tệp `ex17/index.html` bằng trình duyệt. Trong Visual S
 - Chuyển động bằng transition
 
 ## Ảnh mô tả bài 17
-![Ảnh mô tả bài 17](images/screenshot.png)
+<img src="images/screenshot.png" alt="Ảnh mô tả bài 17" width="635" loading="lazy">
 ## Tác giả
 
 - Mã sinh viên: `2551260999`
