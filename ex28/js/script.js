@@ -11,7 +11,13 @@ function hienThiSlide(index) {
     });
 
     nutDau.forEach((nut, viTri) => {
-        nut.classList.toggle('active', viTri === slideDangChon);
+        const dangChon = viTri === slideDangChon;
+        nut.classList.toggle('active', dangChon);
+        if (dangChon) {
+            nut.setAttribute('aria-current', 'true');
+        } else {
+            nut.removeAttribute('aria-current');
+        }
     });
 }
 
@@ -34,7 +40,13 @@ carousel.addEventListener('scroll', () => {
         if (indexGanNhat >= 0 && indexGanNhat < slides.length) {
             slideDangChon = indexGanNhat;
             nutDau.forEach((nut, viTriNut) => {
-                nut.classList.toggle('active', viTriNut === indexGanNhat);
+                const dangChon = viTriNut === indexGanNhat;
+                nut.classList.toggle('active', dangChon);
+                if (dangChon) {
+                    nut.setAttribute('aria-current', 'true');
+                } else {
+                    nut.removeAttribute('aria-current');
+                }
             });
         }
     }
@@ -44,12 +56,14 @@ document.querySelectorAll('[data-tab]').forEach((nut) => {
     nut.addEventListener('click', () => {
         document.querySelectorAll('[data-tab]').forEach((tab) => {
             tab.classList.remove('active');
+            tab.setAttribute('aria-selected', 'false');
         });
         document.querySelectorAll('.tab-pane').forEach((pane) => {
             pane.classList.remove('active');
         });
 
         nut.classList.add('active');
+        nut.setAttribute('aria-selected', 'true');
         document.getElementById(nut.dataset.tab).classList.add('active');
     });
 });

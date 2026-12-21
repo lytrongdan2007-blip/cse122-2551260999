@@ -15,7 +15,7 @@
         <section class="carousel-khu" aria-label="Trình chiếu điểm đến">
             <div class="carousel-scroll" id="carousel-anh">
                 <article class="slide">
-                    <img src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long">
+                    <img src="images/1-vinh-ha-long.jpg" alt="Vịnh Hạ Long" width="2688" height="1512" loading="lazy" decoding="async">
                     <div class="caption">
                         <strong>Vịnh Hạ Long</strong>
                         <span>Kỳ quan thiên nhiên thế giới</span>
@@ -23,7 +23,7 @@
                 </article>
 
                 <article class="slide">
-                    <img src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng">
+                    <img src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng" width="2688" height="1512" loading="lazy" decoding="async">
                     <div class="caption">
                         <strong>Hang Sơn Đoòng</strong>
                         <span>Hang động tự nhiên lớn nhất thế giới</span>
@@ -31,7 +31,7 @@
                 </article>
 
                 <article class="slide">
-                    <img src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc">
+                    <img src="images/3-thac-ban-gioc.jpg" alt="Thác Bản Giốc" width="2688" height="1512" loading="lazy" decoding="async">
                     <div class="caption">
                         <strong>Thác Bản Giốc</strong>
                         <span>Thác nước hùng vĩ vùng biên giới</span>
@@ -43,32 +43,32 @@
             <button class="nut-chuyen nut-phai" type="button" data-carousel="next" aria-label="Ảnh tiếp theo">›</button>
 
             <div class="dau-so" aria-label="Chỉ báo slide">
-                <button class="active" type="button" data-slide="0" aria-label="Slide 1"></button>
+                <button class="active" type="button" data-slide="0" aria-label="Slide 1" aria-current="true"></button>
                 <button type="button" data-slide="1" aria-label="Slide 2"></button>
                 <button type="button" data-slide="2" aria-label="Slide 3"></button>
             </div>
         </section>
 
-        <nav class="nav-pills mb-2" aria-label="Thông tin hành trình">
-            <button class="nav-pill active" type="button" data-tab="gioi-thieu">Giới thiệu</button>
-            <button class="nav-pill" type="button" data-tab="lich-trinh">Lịch trình</button>
-            <button class="nav-pill" type="button" data-tab="chi-phi">Chi phí</button>
+        <nav class="nav-pills mb-2" aria-label="Thông tin hành trình" role="tablist">
+            <button class="nav-pill active" type="button" role="tab" id="tab-gioi-thieu" data-tab="gioi-thieu" aria-controls="gioi-thieu" aria-selected="true">Giới thiệu</button>
+            <button class="nav-pill" type="button" role="tab" id="tab-lich-trinh" data-tab="lich-trinh" aria-controls="lich-trinh" aria-selected="false">Lịch trình</button>
+            <button class="nav-pill" type="button" role="tab" id="tab-chi-phi" data-tab="chi-phi" aria-controls="chi-phi" aria-selected="false">Chi phí</button>
         </nav>
 
         <section class="tab-noi-dung">
-            <div class="tab-pane active" id="gioi-thieu">
+            <div class="tab-pane active" id="gioi-thieu" role="tabpanel" aria-labelledby="tab-gioi-thieu">
                 Hành trình khám phá các danh thắng nổi tiếng Việt Nam với dịch vụ tiêu chuẩn 4 sao.
             </div>
-            <div class="tab-pane" id="lich-trinh">
+            <div class="tab-pane" id="lich-trinh" role="tabpanel" aria-labelledby="tab-lich-trinh">
                 Hạ Long – Sơn Đoòng – Bản Giốc trong chuỗi hành trình 7 ngày 6 đêm.
             </div>
-            <div class="tab-pane" id="chi-phi">
+            <div class="tab-pane" id="chi-phi" role="tabpanel" aria-labelledby="tab-chi-phi">
                 Chi phí trọn gói từ 8.990.000 đồng/người, bao gồm lưu trú và xe di chuyển.
             </div>
         </section>
     </main>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
