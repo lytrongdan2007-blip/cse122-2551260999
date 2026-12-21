@@ -1,0 +1,10 @@
+{
+  "name": "cse122-2551260999",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành HTML/CSS môn CSE122",
+  "private": true,
+  "author": "Lý Trọng Đàn",
+  "scripts": {
+    "start": "python3 -m http.server 8000"
+  }
+}
