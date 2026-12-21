@@ -24,7 +24,7 @@ body {
     min-height: 100vh;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 200px minmax(0, 1fr) 220px;
+    grid-template-columns: 200px minmax(0, 1fr) 160px;
     grid-template-areas:
         "banner banner banner"
         "menu main qc";
@@ -173,4 +173,27 @@ body {
     .quang-cao {
         grid-template-columns: 1fr;
     }
+}
+
+.bai-tap-html {
+    margin-top: 28px;
+}
+
+.hop-vang {
+    padding: 18px 20px;
+    background: #fff8e1;
+    border: 1px solid #f2c94c;
+    border-radius: 8px;
+}
+
+.menu-con {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.menu-con a {
+    color: var(--do-dam);
+    font-weight: 600;
 }
