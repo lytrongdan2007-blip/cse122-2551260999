@@ -50,7 +50,7 @@ body.bg-1 {
 }
 
 .sidebar h1 {
-    border-color: rgba(255, 255, 255, 0.12) !important;
+    border-color: rgba(255, 255, 255, 0.12);
 }
 
 .sidebar .nav-link {
@@ -278,3 +278,8 @@ main.p-7,
         font-size: 20px;
     }
 }
+
+.progress-80 { width: 80%; }
+.progress-75 { width: 75%; }
+.progress-25 { width: 25%; }
+.progress-78 { width: 78%; }
