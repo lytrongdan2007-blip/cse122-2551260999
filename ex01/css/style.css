@@ -17,6 +17,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
+    padding: 24px 0;
     background-color: #FFFFFF;
     font-family: "Times New Roman", Times, serif;
 }
@@ -37,6 +38,8 @@ h1 {
     background-color: var(--hong);
     font-size: 26px;
     font-weight: bold;
+    line-height: 1.4;
+    text-align: center;
     text-transform: uppercase;
 }
 
