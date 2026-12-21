@@ -1,3 +1,9 @@
+:root {
+    --gold: #C9A227;
+    --gold-dark: #A8861B;
+    --text-light: #FFFFFF;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -15,15 +21,15 @@ body {
 .banner {
     max-width: 820px;
     width: 100%;
-    background: linear-gradient(160deg, #C9A227, #A8861B);
-    color: #FFFFFF;
+    background: linear-gradient(160deg, var(--gold), var(--gold-dark));
+    color: var(--text-light);
     padding: 28px 36px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
     overflow: hidden;
 }
 
-h1 {
-    color: #FFFFFF;
+.banner h1 {
+    color: var(--text-light);
     font-size: 26px;
     text-align: center;
     text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
@@ -39,13 +45,13 @@ h1 {
     border-radius: 4px;
 }
 
-p {
+.banner p {
     text-align: justify;
     line-height: 1.6;
     margin: 0 0 14px 0;
 }
 
-p:last-child {
+.banner p:last-child {
     margin-bottom: 0;
 }
 
