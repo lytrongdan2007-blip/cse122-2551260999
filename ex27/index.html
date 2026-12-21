@@ -15,7 +15,7 @@
         <section class="row g-3 mb-4" aria-label="Danh sách danh lam thắng cảnh">
             <div class="col-md-4">
                 <article class="card h-100 shadow-sm">
-                    <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng">
+                    <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng" width="2688" height="1512" loading="lazy" decoding="async">
                     <div class="card-body d-flex flex-column">
                         <h2 class="card-title h6">Hang Sơn Đoòng</h2>
                         <p class="card-text">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
@@ -26,7 +26,7 @@
 
             <div class="col-md-4">
                 <article class="card h-100 shadow-sm">
-                    <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long">
+                    <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long" width="2688" height="1512" loading="lazy" decoding="async">
                     <div class="card-body d-flex flex-column">
                         <h2 class="card-title h6">Đồng bằng sông Cửu Long</h2>
                         <p class="card-text">Chợ nổi, miệt vườn trái cây và văn hóa sông nước.</p>
@@ -37,7 +37,7 @@
 
             <div class="col-md-4">
                 <article class="card h-100 shadow-sm">
-                    <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha">
+                    <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha" width="2688" height="1512" loading="lazy" decoding="async">
                     <div class="card-body d-flex flex-column">
                         <h2 class="card-title h6">Động Phong Nha</h2>
                         <p class="card-text">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
@@ -50,7 +50,7 @@
         <section class="accordion" id="accordionDiaDanh" aria-label="Thông tin du lịch">
             <article class="accordion-item">
                 <h2 class="accordion-header">
-                    <button class="accordion-button" type="button" data-accordion="noiDungMot" aria-expanded="true">
+                    <button class="accordion-button" type="button" data-accordion="noiDungMot" aria-expanded="true" aria-controls="noiDungMot">
                         Kinh nghiệm du lịch
                     </button>
                 </h2>
@@ -63,7 +63,7 @@
 
             <article class="accordion-item">
                 <h2 class="accordion-header">
-                    <button class="accordion-button collapsed" type="button" data-accordion="noiDungHai" aria-expanded="false">
+                    <button class="accordion-button collapsed" type="button" data-accordion="noiDungHai" aria-expanded="false" aria-controls="noiDungHai">
                         Chi phí dự kiến
                     </button>
                 </h2>
@@ -76,25 +76,25 @@
         </section>
     </main>
 
-    <dialog class="dialog-dia-danh" id="dialog-son-doong">
-        <h2>Hang Sơn Đoòng</h2>
+    <dialog class="dialog-dia-danh" id="dialog-son-doong" aria-labelledby="dialog-son-doong-title">
+        <h2 id="dialog-son-doong-title">Hang Sơn Đoòng</h2>
         <p>Hang tự nhiên nổi tiếng với hang động khổng lồ và hệ sinh thái độc đáo tại Quảng Bình.</p>
         <button type="button" class="nut-dong" data-close>Đóng</button>
     </dialog>
 
-    <dialog class="dialog-dia-danh" id="dialog-mekong">
-        <h2>Đồng bằng sông Cửu Long</h2>
+    <dialog class="dialog-dia-danh" id="dialog-mekong" aria-labelledby="dialog-mekong-title">
+        <h2 id="dialog-mekong-title">Đồng bằng sông Cửu Long</h2>
         <p>Khu vực nổi bật với chợ nổi, vườn trái cây, sông rạch và văn hóa miền Tây.</p>
         <button type="button" class="nut-dong" data-close>Đóng</button>
     </dialog>
 
-    <dialog class="dialog-dia-danh" id="dialog-phong-nha">
-        <h2>Động Phong Nha</h2>
+    <dialog class="dialog-dia-danh" id="dialog-phong-nha" aria-labelledby="dialog-phong-nha-title">
+        <h2 id="dialog-phong-nha-title">Động Phong Nha</h2>
         <p>Hang động nổi tiếng với thạch nhũ, hang sông và cảnh quan kỳ ảo ở Quảng Trị.</p>
         <button type="button" class="nut-dong" data-close>Đóng</button>
     </dialog>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
