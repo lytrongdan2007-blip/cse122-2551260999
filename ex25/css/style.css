@@ -18,3 +18,25 @@
     height: var(--image-height);
     object-fit: cover;
 }
+
+@media (max-width: 767.98px) {
+    :root {
+        --image-height: 160px;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover,
+    .card:focus-within {
+        transform: none;
+    }
+}
