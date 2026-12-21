@@ -3,43 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bieu mau dang ky tai khoan co kiem tra JavaScript">
-    <title>Dang ky tai khoan</title>
+    <meta name="description" content="Biểu mẫu đăng ký tài khoản có kiểm tra JavaScript">
+    <title>Đăng ký tài khoản</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main class="khung-trang">
         <form class="the dk the-dang-ky" id="form-dang-ky" novalidate>
-            <h1>Dang ky tai khoan</h1>
-            <p class="mo-ta">Du lieu kiem tra bang JavaScript truoc khi gui.</p>
+            <h1>Đăng ký tài khoản</h1>
+            <p class="mo-ta">Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
 
             <div class="truong">
-                <label for="ho-ten">Ho va ten</label>
-                <input id="ho-ten" name="hoTen" type="text" value="Nguyen Van An" autocomplete="name" aria-describedby="loi-ho-ten">
+                <label for="ho-ten">Họ và tên</label>
+                <input id="ho-ten" name="hoTen" type="text" placeholder="Nhập họ và tên" autocomplete="name" aria-describedby="loi-ho-ten">
                 <div class="thong-bao tb" id="loi-ho-ten" aria-live="polite"></div>
             </div>
 
             <div class="truong">
                 <label for="email">Email</label>
-                <input id="email" name="email" type="email" value="an.nv@" autocomplete="email" aria-describedby="loi-email">
+                <input id="email" name="email" type="email" placeholder="ten@vidu.com" autocomplete="email" aria-describedby="loi-email">
                 <div class="thong-bao tb" id="loi-email" aria-live="polite"></div>
             </div>
 
             <div class="truong">
-                <label for="mat-khau">Mat khau</label>
-                <input id="mat-khau" name="matKhau" type="password" value="***" autocomplete="new-password" aria-describedby="loi-mat-khau">
+                <label for="mat-khau">Mật khẩu</label>
+                <input id="mat-khau" name="matKhau" type="password" placeholder="Nhập mật khẩu" autocomplete="new-password" aria-describedby="loi-mat-khau">
                 <div class="thong-bao tb" id="loi-mat-khau" aria-live="polite"></div>
             </div>
 
             <div class="truong">
-                <label for="xac-nhan-mat-khau">Xac nhan mat khau</label>
-                <input id="xac-nhan-mat-khau" name="xacNhanMatKhau" type="password" value="******" autocomplete="new-password" aria-describedby="loi-xac-nhan">
+                <label for="xac-nhan-mat-khau">Xác nhận mật khẩu</label>
+                <input id="xac-nhan-mat-khau" name="xacNhanMatKhau" type="password" placeholder="Nhập lại mật khẩu" autocomplete="new-password" aria-describedby="loi-xac-nhan">
                 <div class="thong-bao tb" id="loi-xac-nhan" aria-live="polite"></div>
             </div>
 
-            <button type="submit">Dang ky</button>
+            <button type="submit">Đăng ký</button>
         </form>
     </main>
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
