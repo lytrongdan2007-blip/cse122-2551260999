@@ -5,14 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh bằng CSS3 và SVG Filter">
     <title>Hiệu ứng ảnh CSS3 và SVG Filter</title>
+    <meta name="author" content="Lý Trọng Đàn">
+    <link rel="icon" type="image/png" href="images/screenshot.png">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/script.js" defer></script>
 </head>
 <body>
     <main class="phong-thi-nghiem">
+        <h1 class="visually-hidden">Hiệu ứng ảnh CSS3 và SVG Filter</h1>
         <section class="khung-anh" aria-label="Khu vực trưng bày ảnh">
             <div class="nen-anh">
-                <img id="anh-hieu-ung" src="images/hoahong.gif" alt="Bông hoa hồng" width="320" height="240">
+                <img id="anh-hieu-ung" src="images/hoahong.gif" alt="Bông hoa hồng" width="320" height="240" loading="lazy" decoding="async">
             </div>
             <p class="chu-anh">Special For You</p>
         </section>
