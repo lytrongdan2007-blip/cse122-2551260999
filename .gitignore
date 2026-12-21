@@ -1,4 +1,12 @@
-desktop.ini
+# Hệ điều hành
 .DS_Store
-.vscode/
 Thumbs.db
+desktop.ini
+
+# Trình soạn thảo
+.vscode/
+.idea/
+
+# Node.js (nếu dùng công cụ bổ sung)
+node_modules/
+*.log
