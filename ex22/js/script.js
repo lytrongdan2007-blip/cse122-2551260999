@@ -20,4 +20,8 @@ nutCongGat.addEventListener('click', () => {
 });
 
 const cheDoDaLuu = localStorage.getItem('che-do-bai-22');
-apDungCheDo(cheDoDaLuu ? cheDoDaLuu === 'toi' : true);
+apDungCheDo(
+    cheDoDaLuu
+        ? cheDoDaLuu === 'toi'
+        : window.matchMedia('(prefers-color-scheme: dark)').matches
+);
