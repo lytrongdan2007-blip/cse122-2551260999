@@ -5,6 +5,10 @@
     --surface: #FFFFFF;
     --border: #cbd5e1;
     --reset: #e2e8f0;
+    --page: #f1f5f9;
+    --field: #ffffff;
+    --invalid: #dc2626;
+    color-scheme: light dark;
 }
 
 * {
@@ -15,8 +19,8 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f1f5f9;
-    color: #1e293b;
+    background-color: var(--page);
+    color: var(--text);
     line-height: 1.5;
     padding: 40px 15px;
 }
@@ -86,14 +90,27 @@ body {
     font-family: inherit;
     border: 1px solid var(--border);
     border-radius: 6px;
+    background-color: var(--field);
+    color: var(--text);
     outline: none;
-    transition: border-color 0.2s;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .field-group input:focus,
 .field-group select:focus,
 .field-group textarea:focus {
     border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.18);
+}
+
+.field-group textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.field-group input:user-invalid,
+.field-group textarea:user-invalid {
+    border-color: var(--invalid);
 }
 
 /* Hộp kiểm */
@@ -166,5 +183,41 @@ body {
 
     .button-group button {
         width: 100%;
+    }
+}
+
+.button-group button:focus-visible,
+.checkbox-group input[type="checkbox"]:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .field-group input,
+    .field-group select,
+    .field-group textarea,
+    .button-group button {
+        transition: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #2dd4bf;
+        --text: #f1f5f9;
+        --label: #cbd5e1;
+        --surface: #1e293b;
+        --border: #475569;
+        --reset: #334155;
+        --page: #0f172a;
+        --field: #0f172a;
+    }
+
+    .form-card header {
+        color: #04211d;
+    }
+
+    .submit-button {
+        color: #04211d;
     }
 }

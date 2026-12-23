@@ -4,6 +4,10 @@
     --xanh-nhat: #eff6ff;
     --vien-xanh: #b8d9ff;
     --chu: #1f2937;
+    --the: #ffffff;
+    --chu-mo: #64748b;
+    --vien: #e2e8f0;
+    color-scheme: light dark;
 }
 
 * {
@@ -30,6 +34,8 @@ body {
 
 .card {
     overflow: hidden;
+    background: var(--the);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
     border: 0;
     border-radius: 7px;
 }
@@ -54,7 +60,7 @@ body {
 
 .card-text {
     margin-bottom: 10px;
-    color: #64748b;
+    color: var(--chu-mo);
     font-size: 13px;
     line-height: 1.45;
 }
@@ -73,9 +79,9 @@ body {
 
 .accordion {
     overflow: hidden;
-    border: 1px solid #e2e8f0;
+    border: 1px solid var(--vien);
     border-radius: 7px;
-    background: #ffffff;
+    background: var(--the);
 }
 
 .accordion-item {
@@ -83,7 +89,7 @@ body {
 }
 
 .accordion-item + .accordion-item {
-    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid var(--vien);
 }
 
 .accordion-header {
@@ -131,7 +137,7 @@ body {
 
 .accordion-body {
     padding: 12px 14px;
-    color: #475569;
+    color: var(--chu-mo);
     font-size: 13px;
 }
 
@@ -140,6 +146,7 @@ body {
     border: 0;
     border-radius: 10px;
     padding: 22px;
+    background: var(--the);
     color: var(--chu);
     box-shadow: 0 18px 50px rgba(15, 23, 42, 0.28);
 }
@@ -175,5 +182,60 @@ body {
 
     .card-body {
         min-height: 140px;
+    }
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.btn-dialog:hover,
+.nut-dong:hover {
+    filter: brightness(1.08);
+}
+
+.btn-dialog:focus-visible,
+.accordion-button:focus-visible,
+.nut-dong:focus-visible {
+    outline: 2px solid var(--hong);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen: #0f172a;
+        --hong: #fb7185;
+        --xanh-nhat: #1e3a5f;
+        --chu: #f1f5f9;
+        --the: #1e293b;
+        --chu-mo: #cbd5e1;
+        --vien: #334155;
+    }
+
+    .card-title {
+        color: #93c5fd;
+    }
+
+    .accordion-button {
+        color: #93c5fd;
+    }
+
+    .accordion-button.collapsed {
+        background: var(--the);
+        color: var(--chu-mo);
+    }
+
+    .btn-dialog {
+        color: #1f2937;
     }
 }

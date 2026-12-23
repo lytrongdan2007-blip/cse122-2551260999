@@ -3,6 +3,9 @@
     --pink: #FFC0CB;
     --link: #0000EE;
     --surface: #FFFFFF;
+    --ink: #1f2937;
+    --page: #fff5f8;
+    color-scheme: light dark;
 }
 
 * {
@@ -13,7 +16,8 @@ body {
     margin: 0;
     padding: 24px;
     min-height: 100vh;
-    background-color: #fff5f8;
+    background-color: var(--page);
+    color: var(--ink);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -46,6 +50,7 @@ h1 {
 
 .cot-trai img {
     width: 100%;
+    height: auto;
     display: block;
     border-radius: 6px;
 }
@@ -107,5 +112,31 @@ ul {
     .cot-trai img {
         max-height: 260px;
         object-fit: cover;
+    }
+}
+
+.lien-he a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.lien-he a:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #f48fb1;
+        --pink: #4a2436;
+        --link: #93c5fd;
+        --surface: #1f1a1d;
+        --ink: #f9fafb;
+        --page: #141013;
+    }
+
+    .nhan-muc {
+        color: var(--ink);
     }
 }
