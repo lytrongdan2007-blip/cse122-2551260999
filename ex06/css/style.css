@@ -43,6 +43,7 @@ h1 {
 
 .cot-anh img {
     width: 100%;
+    height: auto;
     display: block;
     border-radius: 6px;
 }
@@ -52,6 +53,14 @@ table {
     background-color: var(--surface);
     border-collapse: collapse;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+caption {
+    padding: 10px 12px;
+    color: var(--primary);
+    font-size: 18px;
+    font-weight: bold;
+    text-align: left;
 }
 
 thead th {
@@ -74,6 +83,10 @@ tbody tr:nth-child(odd) {
 
 tbody tr:nth-child(even) {
     background-color: var(--table-even);
+}
+
+tbody tr:hover {
+    background-color: #FBEED3;
 }
 
 .cot-stt {

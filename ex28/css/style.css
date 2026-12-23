@@ -70,6 +70,7 @@ body {
     left: 50%;
     bottom: 24px;
     width: 180px;
+    max-width: calc(100% - 88px);
     transform: translateX(-50%);
     display: flex;
     flex-direction: column;
@@ -172,6 +173,19 @@ body {
 
 .tab-pane.active {
     display: block;
+}
+
+.nut-chuyen:focus-visible,
+.dau-so button:focus-visible,
+.nav-pill:focus-visible {
+    outline: 2px solid var(--xanh-dam);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-scroll {
+        scroll-behavior: auto;
+    }
 }
 
 @media (max-width: 540px) {

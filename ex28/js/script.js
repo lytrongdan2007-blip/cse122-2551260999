@@ -52,18 +52,42 @@ carousel.addEventListener('scroll', () => {
     }
 });
 
-document.querySelectorAll('[data-tab]').forEach((nut) => {
-    nut.addEventListener('click', () => {
-        document.querySelectorAll('[data-tab]').forEach((tab) => {
-            tab.classList.remove('active');
-            tab.setAttribute('aria-selected', 'false');
-        });
-        document.querySelectorAll('.tab-pane').forEach((pane) => {
-            pane.classList.remove('active');
-        });
+const cacTab = [...document.querySelectorAll('[data-tab]')];
 
-        nut.classList.add('active');
-        nut.setAttribute('aria-selected', 'true');
-        document.getElementById(nut.dataset.tab).classList.add('active');
+function chonTab(nut) {
+    cacTab.forEach((tab) => {
+        tab.classList.remove('active');
+        tab.setAttribute('aria-selected', 'false');
+    });
+    document.querySelectorAll('.tab-pane').forEach((pane) => {
+        pane.classList.remove('active');
+    });
+
+    nut.classList.add('active');
+    nut.setAttribute('aria-selected', 'true');
+    document.getElementById(nut.dataset.tab).classList.add('active');
+}
+
+cacTab.forEach((nut, viTri) => {
+    nut.addEventListener('click', () => chonTab(nut));
+
+    nut.addEventListener('keydown', (suKien) => {
+        let viTriMoi = null;
+
+        if (suKien.key === 'ArrowRight') {
+            viTriMoi = (viTri + 1) % cacTab.length;
+        } else if (suKien.key === 'ArrowLeft') {
+            viTriMoi = (viTri - 1 + cacTab.length) % cacTab.length;
+        } else if (suKien.key === 'Home') {
+            viTriMoi = 0;
+        } else if (suKien.key === 'End') {
+            viTriMoi = cacTab.length - 1;
+        }
+
+        if (viTriMoi !== null) {
+            suKien.preventDefault();
+            chonTab(cacTab[viTriMoi]);
+            cacTab[viTriMoi].focus();
+        }
     });
 });
