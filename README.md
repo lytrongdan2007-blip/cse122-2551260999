@@ -34,6 +34,15 @@ Trang thơ được xây dựng bằng HTML5 và CSS3 thuần, không dùng thư
 
 Chi tiết xem tại [`ex01/README.md`](ex01/README.md).
 
+## Các bài đã rà soát và bổ sung tài liệu
+
+- [Bài 06: Các món ngon Hà Nội](ex06/README.md) — bảng danh sách món ăn,
+  bố cục Grid hai cột, responsive một cột trên điện thoại
+- [Bài 07: Khuyến mãi dầu gội Double Rich](ex07/README.md) — trang quảng
+  cáo hai cột ngăn bởi đường kẻ dọc, ảnh sản phẩm nổi trong cột
+- [Bài 28: Khám phá điểm đến](ex28/README.md) — carousel ảnh scroll-snap
+  và tab hành trình điều khiển bằng JavaScript, hỗ trợ bàn phím
+
 ## Cách chạy
 
 Mở trực tiếp tệp `index.html` trong thư mục bài tập bằng trình duyệt,
