@@ -42,6 +42,12 @@ Chi tiết xem tại [`ex01/README.md`](ex01/README.md).
   cáo hai cột ngăn bởi đường kẻ dọc, ảnh sản phẩm nổi trong cột
 - [Bài 28: Khám phá điểm đến](ex28/README.md) — carousel ảnh scroll-snap
   và tab hành trình điều khiển bằng JavaScript, hỗ trợ bàn phím
+- [Bài 05: Công ty Hoa tươi Nhân Ái](ex05/README.md) — bố cục Grid hai
+  cột, danh sách square/circle, responsive và giao diện tối
+- [Bài 10: Biểu mẫu liên hệ khách hàng](ex10/README.md) — form HTML5
+  hai cột, trạng thái focus và `:user-invalid`, giao diện tối
+- [Bài 27: Danh lam thắng cảnh](ex27/README.md) — Card, Dialog và
+  Accordion, đóng hộp thoại bằng phím Esc hoặc bấm ra ngoài
 
 ## Cách chạy
 
