@@ -48,6 +48,12 @@ Chi tiết xem tại [`ex01/README.md`](ex01/README.md).
   hai cột, trạng thái focus và `:user-invalid`, giao diện tối
 - [Bài 27: Danh lam thắng cảnh](ex27/README.md) — Card, Dialog và
   Accordion, đóng hộp thoại bằng phím Esc hoặc bấm ra ngoài
+- [Bài 04: Đà Nẵng – Thành phố đáng sống](ex04/README.md) — bài viết
+  drop cap, ảnh `figure` có chú thích, giao diện tối và giảm chuyển động
+- [Bài 09: CV Online](ex09/README.md) — CV hai cột Grid, liên kết liên
+  hệ bấm được, stylesheet riêng cho in ấn
+- [Bài 18: Bông điên điển](ex18/README.md) — bố cục Grid 65/35, hộp
+  danh sách món ăn hai cột, giao diện tối
 
 ## Cách chạy
 
