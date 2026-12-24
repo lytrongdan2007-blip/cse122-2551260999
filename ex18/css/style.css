@@ -80,6 +80,18 @@ body {
     line-height: 0.85;
 }
 
+.hinh-minh-hoa {
+    margin: 0;
+    min-width: 0;
+}
+
+.hinh-minh-hoa figcaption {
+    margin-top: 6px;
+    font-size: 14px;
+    font-style: italic;
+    color: var(--chu-nhat);
+}
+
 .hinh-dien-dien {
     display: block;
     width: 100%;
@@ -151,13 +163,25 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .hinh-dien-dien,
+    .hinh-minh-hoa,
     .bai-viet-cuoi,
     .hop-danh-sach {
         grid-column: 1;
     }
 
-    .hinh-dien-dien {
+    .hinh-minh-hoa {
+    margin: 0;
+    min-width: 0;
+}
+
+.hinh-minh-hoa figcaption {
+    margin-top: 6px;
+    font-size: 14px;
+    font-style: italic;
+    color: var(--chu-nhat);
+}
+
+.hinh-dien-dien {
         width: min(220px, 100%);
         margin-top: 12px;
     }
@@ -168,5 +192,43 @@ body {
 
     .hop-danh-sach ul {
         grid-template-columns: 1fr;
+    }
+}
+
+::selection {
+    background-color: var(--vang);
+    color: var(--chu);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --trang: #1c1917;
+        --chu: #f5f0e8;
+        --chu-nhat: #a8a29e;
+    }
+
+    body {
+        background: #141210;
+    }
+
+    .tieu-de-bai-viet h1 {
+        color: #ff8a5c;
+    }
+
+    .tieu-de-bai-viet p {
+        color: #ffb59d;
+    }
+
+    .hop-danh-sach {
+        background: #16210f;
+        border-color: #4d7c0f;
+    }
+
+    .hop-danh-sach h2 {
+        color: #fbbf24;
+    }
+
+    .hop-danh-sach li::before {
+        background: #d6d3d1;
     }
 }

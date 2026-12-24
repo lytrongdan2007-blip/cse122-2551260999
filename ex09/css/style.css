@@ -166,3 +166,50 @@ body {
         align-items: center;
     }
 }
+
+/* Liên kết liên hệ bấm được trong cột trái */
+.lien-he a {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+.lien-he a:hover {
+    text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+    outline: 3px solid #ffb300;
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ds-ky-nang li {
+        transition: none;
+    }
+}
+
+/* In CV: bỏ bóng đổ, giữ màu cột trái */
+@media print {
+    body {
+        padding: 0;
+        background-color: #ffffff;
+    }
+
+    .the-cv {
+        width: 100%;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    .cot-trai {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .ds-ky-nang li {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+}
