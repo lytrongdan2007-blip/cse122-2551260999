@@ -31,20 +31,21 @@
             <form id="form-lich">
                 <label>
                     Ngày
-                    <input type="number" id="ngay-nhap" name="ngay" min="1" max="31" required>
+                    <input type="number" id="ngay-nhap" name="ngay" min="1" max="31" inputmode="numeric" autocomplete="off" aria-describedby="form-error" required>
                 </label>
                 <label>
                     Tháng
-                    <input type="number" id="thang-nhap" name="thang" min="1" max="12" required>
+                    <input type="number" id="thang-nhap" name="thang" min="1" max="12" inputmode="numeric" autocomplete="off" aria-describedby="form-error" required>
                 </label>
                 <label>
                     Năm
-                    <input type="number" id="nam-nhap" name="nam" min="1" max="9999" required>
+                    <input type="number" id="nam-nhap" name="nam" min="1" max="9999" inputmode="numeric" autocomplete="off" aria-describedby="form-error" required>
                 </label>
                 <button type="submit">In lịch</button>
             </form>
             <p class="form-error" id="form-error" role="alert"></p>
         </section>
+    <noscript><p class="form-error">Bật JavaScript để in lịch theo ngày bạn nhập.</p></noscript>
     </main>
 </body>
 </html>

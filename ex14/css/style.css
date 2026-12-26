@@ -101,3 +101,44 @@ body {
         padding: 16px;
     }
 }
+
+::selection {
+    color: #fff;
+    background: var(--primary);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wonder-card {
+        transition: none;
+    }
+
+    .wonder-card:hover,
+    .wonder-card:focus-within {
+        transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --primary: #81c784;
+        --title: #fff59d;
+        --text: #e2e8f0;
+        --intro: #a5d6a7;
+        --background: #0f172a;
+        --surface: #1e293b;
+    }
+
+    .main-header {
+        background: #1b5e20;
+    }
+
+    .wonder-card {
+        border-color: #334155;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    .wonder-card:hover,
+    .wonder-card:focus-within {
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.55);
+    }
+}

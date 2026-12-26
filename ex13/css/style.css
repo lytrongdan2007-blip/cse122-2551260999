@@ -96,3 +96,32 @@ h1 {
         width: clamp(8px, 7vw, 38px);
     }
 }
+
+::selection {
+    color: #fff;
+    background: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dau-hai-cham {
+        animation: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --background: #0f172a;
+        --surface: #1e293b;
+        --clock-border: #475569;
+        --text: #e2e8f0;
+        --accent: #ef9a9a;
+    }
+
+    .khung-dong-ho {
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .greeting-box {
+        border-color: #334155;
+    }
+}
