@@ -54,6 +54,12 @@ Chi tiết xem tại [`ex01/README.md`](ex01/README.md).
   hệ bấm được, stylesheet riêng cho in ấn
 - [Bài 18: Bông điên điển](ex18/README.md) — bố cục Grid 65/35, hộp
   danh sách món ăn hai cột, giao diện tối
+- [Bài 12: In lịch theo ngày](ex12/README.md) — tờ lịch Grid, form
+  kiểm tra ngày hợp lệ, giao diện tối và stylesheet in ấn
+- [Bài 13: Đồng hồ điện tử](ex13/README.md) — đồng hồ ảnh chữ số cập
+  nhật mỗi giây, dấu hai chấm nhấp nháy, giảm chuyển động
+- [Bài 14: 6 kỳ quan thiên nhiên Việt Nam](ex14/README.md) — lưới thẻ
+  Grid 3 cột dựng bằng JavaScript, hiệu ứng hover, giao diện tối
 
 ## Cách chạy
 
