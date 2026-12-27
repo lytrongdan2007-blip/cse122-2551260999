@@ -220,3 +220,67 @@ body {
         transition: none;
     }
 }
+
+::selection {
+    color: #ffffff;
+    background: var(--xanh);
+}
+
+.nut-hieu-ung {
+    transition: border-color 0.2s ease, background-color 0.2s ease,
+        color 0.2s ease, transform 0.15s ease;
+}
+
+.nut-hieu-ung:hover {
+    background: #e7f1ff;
+}
+
+.nut-hieu-ung.chon:hover {
+    background: #0b5ed7;
+}
+
+.nut-hieu-ung:active {
+    transform: translateY(1px);
+}
+
+.thong-bao-js {
+    margin: 0;
+    padding: 10px 14px;
+    border-radius: 8px;
+    background: #fff3cd;
+    color: #664d03;
+    font-size: 14px;
+    text-align: center;
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #11161a;
+    }
+
+    .nut-hieu-ung {
+        border-color: #495057;
+        background: #212b31;
+        color: #e9ecef;
+    }
+
+    .nut-hieu-ung:hover {
+        background: #2b3942;
+    }
+
+    .nut-hieu-ung.chon {
+        border-color: var(--xanh);
+        background: var(--xanh);
+        color: #ffffff;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nut-hieu-ung {
+        transition: none;
+    }
+
+    .nut-hieu-ung:active {
+        transform: none;
+    }
+}

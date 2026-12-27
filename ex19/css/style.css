@@ -99,3 +99,59 @@ body {
         text-align: left;
     }
 }
+
+::selection {
+    color: #ffffff;
+    background: var(--vien-cam);
+}
+
+.cot-anh figure {
+    margin: 0;
+}
+
+.cot-anh figcaption {
+    margin-top: 8px;
+    color: #6b4e00;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+}
+
+.cot-anh img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cot-anh img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cot-anh img {
+        transition: none;
+    }
+
+    .cot-anh img:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen-vang-nhat: #2a2113;
+        --chu: #f3e9d2;
+    }
+
+    body {
+        background: #171310;
+    }
+
+    .cot-anh figcaption {
+        color: #e8c87a;
+    }
+
+    .dia-danh {
+        color: #ffd9a0;
+        background: #4a3410;
+    }
+}

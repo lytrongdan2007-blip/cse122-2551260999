@@ -169,3 +169,95 @@ body {
         transform: none;
     }
 }
+
+::selection {
+    color: #ffffff;
+    background: var(--cham);
+}
+
+.plan {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.plan:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.14);
+}
+
+.plan.hot:hover {
+    transform: translateY(-14px);
+}
+
+.nut-goi {
+    transition: background-color 0.2s ease, color 0.2s ease,
+        filter 0.2s ease, transform 0.15s ease;
+}
+
+.nut-goi:hover {
+    background: var(--cham);
+    color: #ffffff;
+}
+
+.plan.hot .nut-goi:hover {
+    filter: brightness(1.1);
+}
+
+.nut-goi:focus-visible {
+    outline: 3px solid rgba(79, 70, 229, 0.45);
+    outline-offset: 3px;
+}
+
+.nut-goi:active {
+    transform: translateY(1px);
+}
+
+@media (max-width: 768px) {
+    .plan:hover,
+    .plan.hot:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .nut-goi {
+        transition: none;
+    }
+
+    .plan:hover,
+    .plan.hot:hover,
+    .nut-goi:active {
+        transform: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --nen: #0f172a;
+        --the: #1e293b;
+        --chu: #e2e8f0;
+        --chu-phu: #94a3b8;
+        --vien: #334155;
+        --cham: #818cf8;
+    }
+
+    .tieu-de-bang-gia h1 {
+        color: #f1f5f9;
+    }
+
+    .tieu-de-bang-gia p {
+        color: var(--chu-phu);
+    }
+
+    .quyen-loi li {
+        border-bottom-color: #334155;
+    }
+
+    .plan.hot .nut-goi {
+        color: #0f172a;
+    }
+
+    .nut-goi:hover {
+        color: #0f172a;
+    }
+}
