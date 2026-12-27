@@ -60,6 +60,12 @@ Chi tiết xem tại [`ex01/README.md`](ex01/README.md).
   nhật mỗi giây, dấu hai chấm nhấp nháy, giảm chuyển động
 - [Bài 14: 6 kỳ quan thiên nhiên Việt Nam](ex14/README.md) — lưới thẻ
   Grid 3 cột dựng bằng JavaScript, hiệu ứng hover, giao diện tối
+- [Bài 19: Mũi Né – Huyền bí và quyến rũ](ex19/README.md) — bố cục
+  Grid hai cột, ảnh có chú thích, giao diện tối và giảm chuyển động
+- [Bài 20: Hiệu ứng ảnh CSS3 và SVG Filter](ex20/README.md) — 13
+  hiệu ứng ảnh bằng CSS filter, thanh nút Flexbox, giao diện tối
+- [Bài 24: Bảng giá khoá học](ex24/README.md) — ba thẻ gói Grid,
+  gói Pro nổi bật, hover nhấc thẻ, giao diện tối
 
 ## Cách chạy
 
