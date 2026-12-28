@@ -136,3 +136,9 @@ body {
         gap: 16px;
     }
 }
+
+/* Hai cột nội dung co lại được trong Grid, tránh tràn ngang */
+.left-col,
+.right-col {
+    min-width: 0;
+}

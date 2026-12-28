@@ -140,3 +140,8 @@ ul {
         color: var(--ink);
     }
 }
+
+/* Cột nội dung co lại được trong Grid, tránh tràn ngang trên màn hình hẹp */
+.cot-phai {
+    min-width: 0;
+}

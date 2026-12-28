@@ -117,3 +117,8 @@ tbody tr:hover {
         overflow-x: auto;
     }
 }
+
+/* Cột nội dung co lại được trong Grid, tránh tràn ngang trên màn hình hẹp */
+.cot-bang {
+    min-width: 0;
+}
